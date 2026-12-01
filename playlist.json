@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-01T12:34:31+00:00",
+  "generated_at": "2026-12-01T19:31:18+07:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-01T12:34:31+00:00",
+      "generated_at": "2026-12-01T19:31:18+07:00",
       "crawl_status": "ok",
       "groups": [
         {
