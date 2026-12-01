@@ -6,16 +6,38 @@ MUC = Truyền hình & YouTube
 RA = playlist.json
 
 # Kênh YouTube: Tên nhóm | @kênh | số video mới nhất
-YOUTUBE = VTV24 - Thời sự | UCabsTV34JwALXKGMqHpvUiA | 6
-YOUTUBE = VTV3 - Olympia & Gameshow | UCl-Wf44-szOK5QjSmQ2KCug | 5
-YOUTUBE = VTV4 | UCQ4JPrrur8XOuxNugXmc39g | 5
-YOUTUBE = VTV7 - Giáo dục | UC5r0xuk4DsjsYiCq8H7AlDg | 5
-YOUTUBE = VTV Giải Trí - Phim | UCuJ5k3GndbHnXLYyiIR6Z8Q | 5
+YOUTUBE = VTV24 - Thời sự | @vtv24 | 6
+YOUTUBE = VTV3 - Olympia & Gameshow | @VTV3GIAITRI | 5
+YOUTUBE = VTV4 | @VTV4go | 5
+YOUTUBE = VTV7 - Giáo dục | @VTV7tv | 5
+YOUTUBE = VTV Giải Trí - Phim | @VTVGiaiTriOfficial | 5
+YOUTUBE = HTV - Tin tức | UCZYKmEA2iQOSbyKc6xj5Vfw | 5
+YOUTUBE = HTV - Giải trí | UCbq8aOyj9ZtIqcD-0MwG1fQ | 5
+YOUTUBE = THVL - Giải trí | UCruaM4824Rr_ry7fsD5Jwag | 5
+YOUTUBE = THVL - Phim | UCrS7tv883mVqv07HKgVuwAA | 5
+YOUTUBE = VTC1 - Tin tức | UCQcV5b61XvOIGm1m2OJBYPQ | 5
+YOUTUBE = VTC14 | UCinkijG72G87sn-mtaFJTbA | 5
+YOUTUBE = VTC NOW | UCL9-pEHNBs3N4r2bMoXdLJA | 5
 
 # File .m3u hoặc link
 NGUON = kenh-mien-phi.m3u
+NGUON = https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/vmttv
 
 # Bỏ nhóm/kênh có chứa chữ
+BO = COLA TV
+BO = COLA TV SV2
+BO = COLA TV SV3
+BO = GÀ VÀNG 33
+BO = GÀ VÀNG 33 SV2
+BO = KHÁN ĐÀI TV
+BO = GÀ VÀNG 24h
+BO = XÔI CHÈ TV
+BO = XÔI CHÈ TV
+BO = Trung Quốc
+BO = Thái Lan
+BO = UK Radio
+BO = Israel
+BO = LIVE EVENTS 🔴
 
 # Chỉ giữ nhóm/kênh có chứa chữ (trống = giữ hết)
 
