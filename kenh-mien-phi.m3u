@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 group-title="Tin tức quốc tế",DW English (Đức)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 group-title="Tin tức quốc tế",DW Español (Đức)
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+#EXTINF:-1 group-title="Tin tức quốc tế",France 24 English (Pháp)
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Tin tức quốc tế",France 24 Français (Pháp)
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="Tin tức quốc tế",TRT World (Thổ Nhĩ Kỳ)
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Tin tức quốc tế",Arirang (Hàn Quốc)
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 group-title="YouTube - Trực tiếp",VTV24
+https://www.youtube.com/@VTV24/live
+#EXTINF:-1 group-title="YouTube - Trực tiếp",DW News
+https://www.youtube.com/@DWNews/live
+#EXTINF:-1 group-title="YouTube - Trực tiếp",France 24 English
+https://www.youtube.com/@France24_en/live
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/1IVlILdETAw/hqdefault.jpg" group-title="YouTube - Khoa học (TED-Ed)",Ăn nhầm thức ăn bị mốc thì sao?
+https://www.youtube.com/watch?v=1IVlILdETAw
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/fqL9dt6QHWg/hqdefault.jpg" group-title="YouTube - Khoa học (TED-Ed)",5 phát hiện khoa học nguy hiểm nhất
+https://www.youtube.com/watch?v=fqL9dt6QHWg
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/dkocGur84i8/hqdefault.jpg" group-title="YouTube - Khoa học (TED-Ed)",Ba từ vận hành mọi thiết bị điện tử
+https://www.youtube.com/watch?v=dkocGur84i8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/aDblEBU41nA/hqdefault.jpg" group-title="YouTube - Khoa học (TED-Ed)",Vì sao hạt tiêu phổ biến đến vậy?
+https://www.youtube.com/watch?v=aDblEBU41nA
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/hCkyIuXEGGk/hqdefault.jpg" group-title="YouTube - Khoa học (Kurzgesagt)",Nếu Trái Đất quay nhanh gấp đôi?
+https://www.youtube.com/watch?v=hCkyIuXEGGk
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3X0UcSRQOY4/hqdefault.jpg" group-title="YouTube - Khoa học (Kurzgesagt)",Thứ trong bếp có thể cứu hàng triệu người
+https://www.youtube.com/watch?v=3X0UcSRQOY4
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/NKeZ_HRk_O8/hqdefault.jpg" group-title="YouTube - Khoa học (Kurzgesagt)",Làm mát phòng bằng tủ lạnh được không?
+https://www.youtube.com/watch?v=NKeZ_HRk_O8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/p60kliiJUTs/hqdefault.jpg" group-title="YouTube - Vũ trụ (NASA)",Phóng tàu tiếp tế Northrop Grumman CRS-25
+https://www.youtube.com/watch?v=p60kliiJUTs
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/LwQMevphh10/hqdefault.jpg" group-title="YouTube - Vũ trụ (NASA)",Phóng tàu chở hàng Progress 97
+https://www.youtube.com/watch?v=LwQMevphh10

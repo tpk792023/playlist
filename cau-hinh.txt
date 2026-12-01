@@ -1,0 +1,25 @@
+# ===== CẤU HÌNH TẠO PLAYLIST =====
+# File này do cửa sổ TaoPlaylist tự ghi. Thầy nên sửa bằng cửa sổ đó cho dễ.
+
+TEN = Kênh miễn phí của Thầy
+MUC = Truyền hình & YouTube
+RA = playlist.json
+
+# Kênh YouTube: Tên nhóm | @kênh | số video mới nhất
+YOUTUBE = VTV24 - Thời sự | UCabsTV34JwALXKGMqHpvUiA | 6
+YOUTUBE = VTV3 - Olympia & Gameshow | UCl-Wf44-szOK5QjSmQ2KCug | 5
+YOUTUBE = VTV4 | UCQ4JPrrur8XOuxNugXmc39g | 5
+YOUTUBE = VTV7 - Giáo dục | UC5r0xuk4DsjsYiCq8H7AlDg | 5
+YOUTUBE = VTV Giải Trí - Phim | UCuJ5k3GndbHnXLYyiIR6Z8Q | 5
+
+# File .m3u hoặc link
+NGUON = kenh-mien-phi.m3u
+
+# Bỏ nhóm/kênh có chứa chữ
+
+# Chỉ giữ nhóm/kênh có chứa chữ (trống = giữ hết)
+
+# Đổi tên nhóm: cũ -> mới
+
+VIDEO = khong
+COT = 2
