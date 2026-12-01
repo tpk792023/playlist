@@ -1,12 +1,15 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-01T11:58:42+00:00",
+  "generated_at": "2026-12-01T12:08:33+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
+      "url": "https://www.youtube.com/",
+      "generated_at": "2026-12-01T12:08:33+00:00",
+      "crawl_status": "ok",
       "groups": [
         {
           "id": "truyen-hinh-youtube-group-0",
@@ -19,6 +22,9 @@
               "name": "Khi niềm tự hào dân tộc lan tỏa từ lịch sử đến đời thường | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/6GR6_v3mbwI/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/6GR6_v3mbwI/hqdefault.jpg",
                 "height": 480,
@@ -28,6 +34,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-1-source",
@@ -55,6 +62,9 @@
               "name": "Fed, ECB và BoJ cân nhắc tăng lãi suất  | Cụm tin Quốc tế | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/MErzTni9lns/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/MErzTni9lns/hqdefault.jpg",
                 "height": 480,
@@ -64,6 +74,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-2-source",
@@ -91,6 +102,9 @@
               "name": "Khởi tố vụ vận chuyển ma túy và vũ khí quân dụng từ Lào về Việt Nam | Cụm tin | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/Eurb4lRH62g/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/Eurb4lRH62g/hqdefault.jpg",
                 "height": 480,
@@ -100,6 +114,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-3-source",
@@ -127,6 +142,9 @@
               "name": "Nga phản đối quyết định đóng cửa biên giới của Estonia | Cụm tin Quốc tế | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/4TA09k5ybaE/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/4TA09k5ybaE/hqdefault.jpg",
                 "height": 480,
@@ -136,6 +154,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-4-source",
@@ -163,6 +182,9 @@
               "name": "Thời sự toàn cảnh trưa 01/12: Thưởng Tết Nguyên đán 2027 tăng 4% | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/jMRgMMjNsRw/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/jMRgMMjNsRw/hqdefault.jpg",
                 "height": 480,
@@ -172,6 +194,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-5-source",
@@ -199,6 +222,9 @@
               "name": "Tin nóng 10 phút 01/12: Bắt đầu xét xử Nguyễn Ngọc Thuỷ và 28 bị cáo | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/d1dRt3l4Pzw/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/d1dRt3l4Pzw/hqdefault.jpg",
                 "height": 480,
@@ -208,6 +234,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-6-source",
@@ -243,6 +270,9 @@
               "name": "Vòng “Tăng tốc” gay cấn, điểm số liên tục đảo chiều | Đường lên đỉnh Olympia",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/ILlm1MYDJuY/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/ILlm1MYDJuY/hqdefault.jpg",
                 "height": 480,
@@ -252,6 +282,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-7-source",
@@ -279,6 +310,9 @@
               "name": "Căng thẳng từ vòng đầu tiên,những khoảng cách được tạo ra ở vòng khởi động | Đường lên đỉnh Olympia",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/svRFG8UJexU/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/svRFG8UJexU/hqdefault.jpg",
                 "height": 480,
@@ -288,6 +322,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-8-source",
@@ -315,6 +350,9 @@
               "name": "NSND Trọng Trinh thốt lên “HẠI NÃO” trước độ khó của những câu hỏi Vua tiếng Việt",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/avaXlLSypHI/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/avaXlLSypHI/hqdefault.jpg",
                 "height": 480,
@@ -324,6 +362,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-9-source",
@@ -351,6 +390,9 @@
               "name": "Câu hỏi khiến người chơi Vua tiếng Việt lúng túng, ở nhà trả lời vanh vách đến trường quay bối rối",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/NOgtsS4XLbo/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/NOgtsS4XLbo/hqdefault.jpg",
                 "height": 480,
@@ -360,6 +402,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-10-source",
@@ -387,6 +430,9 @@
               "name": "GÌ THẾ NHỈ? 30/11: CÔ ĐƠN KÉO DÀI TĂNG NGUY CƠ SA SÚT TRÍ TUỆ | VTV3",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/mhKXOcpYAFo/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/mhKXOcpYAFo/hqdefault.jpg",
                 "height": 480,
@@ -396,6 +442,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-11-source",
@@ -431,6 +478,9 @@
               "name": "UAV Việt Nam| VTV4",
               "subtitle": "VTV4",
               "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/K5b9v6twf3Q/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/K5b9v6twf3Q/hqdefault.jpg",
                 "height": 480,
@@ -440,6 +490,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-12-source",
@@ -467,6 +518,9 @@
               "name": "Đường trở về| VTV4",
               "subtitle": "VTV4",
               "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/hPSQ0Wf1z0Q/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/hPSQ0Wf1z0Q/hqdefault.jpg",
                 "height": 480,
@@ -476,6 +530,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-13-source",
@@ -503,6 +558,9 @@
               "name": "🥶😶‍🌫️Vì sao cứ vào mùa thu mùa đông ở miền Bắc, bạn lại thấy bụi mịn nhiều hơn mùa hè? |  VTV4",
               "subtitle": "VTV4",
               "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/bk6OnkFCHGQ/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/bk6OnkFCHGQ/hqdefault.jpg",
                 "height": 480,
@@ -512,6 +570,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-14-source",
@@ -539,6 +598,9 @@
               "name": "Những người lính thép| VTV4",
               "subtitle": "VTV4",
               "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/VQIA-PtZ6GM/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/VQIA-PtZ6GM/hqdefault.jpg",
                 "height": 480,
@@ -548,6 +610,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-15-source",
@@ -575,6 +638,9 @@
               "name": "Những người giữ biển| VTV4",
               "subtitle": "VTV4",
               "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/TJnjat1o_qQ/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/TJnjat1o_qQ/hqdefault.jpg",
                 "height": 480,
@@ -584,6 +650,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-16-source",
@@ -619,6 +686,9 @@
               "name": "CÙNG NÓI TIẾNG HÀN (Mùa 5) | Tập 21: Một ngày làm \"hot vlogger\" văn phòng!",
               "subtitle": "VTV7 - Giáo dục",
               "is_live": false,
+              "sport": "VTV7 - Giáo dục",
+              "home_logo": "https://i.ytimg.com/vi/WbK9_Wfjovc/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/WbK9_Wfjovc/hqdefault.jpg",
                 "height": 480,
@@ -628,6 +698,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-17-source",
@@ -655,6 +726,9 @@
               "name": "CÙNG NÓI TIẾNG HÀN (Mùa 5) | Tập 20: Giải đáp chuyện nghề cùng tiền bối!",
               "subtitle": "VTV7 - Giáo dục",
               "is_live": false,
+              "sport": "VTV7 - Giáo dục",
+              "home_logo": "https://i.ytimg.com/vi/Cp1I6g2VfMI/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/Cp1I6g2VfMI/hqdefault.jpg",
                 "height": 480,
@@ -664,6 +738,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-18-source",
@@ -691,6 +766,9 @@
               "name": "CÙNG NÓI TIẾNG HÀN (Mùa 5) | Tập 19: Hăng hái quá cũng là vấn đề trong công việc?",
               "subtitle": "VTV7 - Giáo dục",
               "is_live": false,
+              "sport": "VTV7 - Giáo dục",
+              "home_logo": "https://i.ytimg.com/vi/-Es-C8geGEY/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/-Es-C8geGEY/hqdefault.jpg",
                 "height": 480,
@@ -700,6 +778,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-19-source",
@@ -727,6 +806,9 @@
               "name": "ĐẤU TRƯỜNG IQ-TECH Tập 1: Cùng các học sinh tài năng tìm hiểu về công nghệ số và an toàn mạng!",
               "subtitle": "VTV7 - Giáo dục",
               "is_live": false,
+              "sport": "VTV7 - Giáo dục",
+              "home_logo": "https://i.ytimg.com/vi/kJumtMoxlts/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/kJumtMoxlts/hqdefault.jpg",
                 "height": 480,
@@ -736,6 +818,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-20-source",
@@ -763,6 +846,9 @@
               "name": "CÙNG NÓI TIẾNG HÀN (Mùa 5) | Tập 18: Hài nhạt đúng lúc, thoát bẫy lừa đảo!",
               "subtitle": "VTV7 - Giáo dục",
               "is_live": false,
+              "sport": "VTV7 - Giáo dục",
+              "home_logo": "https://i.ytimg.com/vi/dBwqNO0K9mg/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/dBwqNO0K9mg/hqdefault.jpg",
                 "height": 480,
@@ -772,6 +858,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-21-source",
@@ -807,6 +894,9 @@
               "name": "Triết nói lời xin lỗi Hạnh | Preview Căn Nhà Không Mái Che | Tập 23",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/EHt4P87-YdU/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/EHt4P87-YdU/hqdefault.jpg",
                 "height": 480,
@@ -816,6 +906,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-22-source",
@@ -843,6 +934,9 @@
               "name": "Phong tỏ tình với Trâm | Preview Xóm Nhỏ | Tập 27",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/5N7NbZw4U1A/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/5N7NbZw4U1A/hqdefault.jpg",
                 "height": 480,
@@ -852,6 +946,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-23-source",
@@ -879,6 +974,9 @@
               "name": "Trâm bị quản lý xử ép, giải cứu 1 nạn nhân bị Duyên 'đào lửa' | Xóm Nhỏ | Tập 26",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/ITXPbtM0FAc/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/ITXPbtM0FAc/hqdefault.jpg",
                 "height": 480,
@@ -888,6 +986,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-24-source",
@@ -915,6 +1014,9 @@
               "name": "TRỰC TIẾP Xóm Nhỏ Full Tập 26",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/kAD1LYUmTxk/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/kAD1LYUmTxk/hqdefault.jpg",
                 "height": 480,
@@ -924,6 +1026,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-25-source",
@@ -951,6 +1054,9 @@
               "name": "Hé lộ lý lịch cộm cán của Hiền 'cá sấu', Sỹ cảnh báo anh Toản cẩn thận| Căn Nhà Không Mái Che Tập 22",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/ulZIYMX0-zc/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/ulZIYMX0-zc/hqdefault.jpg",
                 "height": 480,
@@ -960,6 +1066,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-26-source",
@@ -995,8 +1102,11 @@
               "name": "DW English (Đức)",
               "subtitle": "Tin tức quốc tế",
               "is_live": true,
+              "sport": "Tin tức quốc tế",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1004,6 +1114,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-27-source",
@@ -1024,14 +1142,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1039,8 +1149,11 @@
               "name": "DW Español (Đức)",
               "subtitle": "Tin tức quốc tế",
               "is_live": true,
+              "sport": "Tin tức quốc tế",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1048,6 +1161,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-28-source",
@@ -1068,14 +1189,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1083,8 +1196,11 @@
               "name": "France 24 English (Pháp)",
               "subtitle": "Tin tức quốc tế",
               "is_live": true,
+              "sport": "Tin tức quốc tế",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1092,6 +1208,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-29-source",
@@ -1112,14 +1236,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1127,8 +1243,11 @@
               "name": "France 24 Français (Pháp)",
               "subtitle": "Tin tức quốc tế",
               "is_live": true,
+              "sport": "Tin tức quốc tế",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1136,6 +1255,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-30-source",
@@ -1156,14 +1283,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1171,8 +1290,11 @@
               "name": "TRT World (Thổ Nhĩ Kỳ)",
               "subtitle": "Tin tức quốc tế",
               "is_live": true,
+              "sport": "Tin tức quốc tế",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1180,6 +1302,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-31-source",
@@ -1200,14 +1330,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1215,8 +1337,11 @@
               "name": "Arirang (Hàn Quốc)",
               "subtitle": "Tin tức quốc tế",
               "is_live": true,
+              "sport": "Tin tức quốc tế",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1224,6 +1349,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-32-source",
@@ -1244,14 +1377,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             }
           ]
@@ -1267,8 +1392,11 @@
               "name": "VTV24",
               "subtitle": "YouTube - Trực tiếp",
               "is_live": true,
+              "sport": "YouTube - Trực tiếp",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1276,6 +1404,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-33-source",
@@ -1296,14 +1432,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1311,8 +1439,11 @@
               "name": "DW News",
               "subtitle": "YouTube - Trực tiếp",
               "is_live": true,
+              "sport": "YouTube - Trực tiếp",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1320,6 +1451,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-34-source",
@@ -1340,14 +1479,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             },
             {
@@ -1355,8 +1486,11 @@
               "name": "France 24 English",
               "subtitle": "YouTube - Trực tiếp",
               "is_live": true,
+              "sport": "YouTube - Trực tiếp",
+              "home_logo": "https://www.youtube.com/img/desktop/yt_1200.png",
+              "away_logo": "",
               "image": {
-                "url": "",
+                "url": "https://www.youtube.com/img/desktop/yt_1200.png",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1364,6 +1498,14 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [
+                {
+                  "position": "top-left",
+                  "text": "Live",
+                  "color": "#EF4444",
+                  "text_color": "#FFFFFF"
+                }
+              ],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-35-source",
@@ -1384,14 +1526,6 @@
                     }
                   ]
                 }
-              ],
-              "labels": [
-                {
-                  "position": "top-left",
-                  "text": "Live",
-                  "color": "#EF4444",
-                  "text_color": "#FFFFFF"
-                }
               ]
             }
           ]
@@ -1407,6 +1541,9 @@
               "name": "Ăn nhầm thức ăn bị mốc thì sao?",
               "subtitle": "YouTube - Khoa học (TED-Ed)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (TED-Ed)",
+              "home_logo": "https://i.ytimg.com/vi/1IVlILdETAw/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/1IVlILdETAw/hqdefault.jpg",
                 "height": 480,
@@ -1416,6 +1553,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-36-source",
@@ -1443,6 +1581,9 @@
               "name": "5 phát hiện khoa học nguy hiểm nhất",
               "subtitle": "YouTube - Khoa học (TED-Ed)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (TED-Ed)",
+              "home_logo": "https://i.ytimg.com/vi/fqL9dt6QHWg/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/fqL9dt6QHWg/hqdefault.jpg",
                 "height": 480,
@@ -1452,6 +1593,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-37-source",
@@ -1479,6 +1621,9 @@
               "name": "Ba từ vận hành mọi thiết bị điện tử",
               "subtitle": "YouTube - Khoa học (TED-Ed)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (TED-Ed)",
+              "home_logo": "https://i.ytimg.com/vi/dkocGur84i8/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/dkocGur84i8/hqdefault.jpg",
                 "height": 480,
@@ -1488,6 +1633,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-38-source",
@@ -1515,6 +1661,9 @@
               "name": "Vì sao hạt tiêu phổ biến đến vậy?",
               "subtitle": "YouTube - Khoa học (TED-Ed)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (TED-Ed)",
+              "home_logo": "https://i.ytimg.com/vi/aDblEBU41nA/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/aDblEBU41nA/hqdefault.jpg",
                 "height": 480,
@@ -1524,6 +1673,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-39-source",
@@ -1559,6 +1709,9 @@
               "name": "Nếu Trái Đất quay nhanh gấp đôi?",
               "subtitle": "YouTube - Khoa học (Kurzgesagt)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (Kurzgesagt)",
+              "home_logo": "https://i.ytimg.com/vi/hCkyIuXEGGk/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/hCkyIuXEGGk/hqdefault.jpg",
                 "height": 480,
@@ -1568,6 +1721,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-40-source",
@@ -1595,6 +1749,9 @@
               "name": "Thứ trong bếp có thể cứu hàng triệu người",
               "subtitle": "YouTube - Khoa học (Kurzgesagt)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (Kurzgesagt)",
+              "home_logo": "https://i.ytimg.com/vi/3X0UcSRQOY4/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/3X0UcSRQOY4/hqdefault.jpg",
                 "height": 480,
@@ -1604,6 +1761,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-41-source",
@@ -1631,6 +1789,9 @@
               "name": "Làm mát phòng bằng tủ lạnh được không?",
               "subtitle": "YouTube - Khoa học (Kurzgesagt)",
               "is_live": false,
+              "sport": "YouTube - Khoa học (Kurzgesagt)",
+              "home_logo": "https://i.ytimg.com/vi/NKeZ_HRk_O8/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/NKeZ_HRk_O8/hqdefault.jpg",
                 "height": 480,
@@ -1640,6 +1801,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-42-source",
@@ -1675,6 +1837,9 @@
               "name": "Phóng tàu tiếp tế Northrop Grumman CRS-25",
               "subtitle": "YouTube - Vũ trụ (NASA)",
               "is_live": false,
+              "sport": "YouTube - Vũ trụ (NASA)",
+              "home_logo": "https://i.ytimg.com/vi/p60kliiJUTs/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/p60kliiJUTs/hqdefault.jpg",
                 "height": 480,
@@ -1684,6 +1849,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-43-source",
@@ -1711,6 +1877,9 @@
               "name": "Phóng tàu chở hàng Progress 97",
               "subtitle": "YouTube - Vũ trụ (NASA)",
               "is_live": false,
+              "sport": "YouTube - Vũ trụ (NASA)",
+              "home_logo": "https://i.ytimg.com/vi/LwQMevphh10/hqdefault.jpg",
+              "away_logo": "",
               "image": {
                 "url": "https://i.ytimg.com/vi/LwQMevphh10/hqdefault.jpg",
                 "height": 480,
@@ -1720,6 +1889,7 @@
               },
               "type": "single",
               "display": "thumbnail-only",
+              "labels": [],
               "sources": [
                 {
                   "id": "truyen-hinh-youtube-44-source",
