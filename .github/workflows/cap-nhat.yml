@@ -1,0 +1,42 @@
+# Tự tạo lại playlist.json theo cau-hinh.txt:
+#  - mỗi 3 giờ (để lấy video YouTube mới nhất),
+#  - mỗi khi Thầy sửa cau-hinh.txt, file .m3u hoặc script,
+#  - hoặc khi Thầy bấm "Run workflow" trong tab Actions.
+name: Cap nhat playlist
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  push:
+    paths:
+      - "cau-hinh.txt"
+      - "*.m3u"
+      - "m3u2json.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tao playlist.json
+        run: python m3u2json.py -c cau-hinh.txt
+      - name: Luu len kho neu co thay doi
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add playlist.json
+          # Bo qua neu chi khac dong generated_at
+          if ! git diff --cached --quiet -I '"generated_at"'; then
+            git commit -m "Cap nhat playlist.json"
+            git push
+          else
+            echo "Khong co thay doi."
+            git reset -q playlist.json
+          fi
