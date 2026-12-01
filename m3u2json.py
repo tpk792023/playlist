@@ -23,6 +23,8 @@ import urllib.request
 from datetime import datetime
 
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
+# Ảnh dùng khi kênh không có logo (một số app không hiện kênh có ảnh trống)
+LOGO_MAC_DINH = "https://www.youtube.com/img/desktop/yt_1200.png"
 
 
 def slug(text):
@@ -190,35 +192,39 @@ def build_json(items, list_name, provider_name, source_url, live, grid):
                     "name": ("Trực Tiếp" if ch_live else "Xem") if si == 0 else f"Server {si + 1}",
                     "remote_data": remote,
                 })
+            # Giữ đủ các trường và đúng thứ tự như file mẫu, vì có app bỏ qua kênh thiếu trường
+            logo = ch["logo"] or LOGO_MAC_DINH
             channel = {
                 "id": cid,
                 "name": cname,
                 "subtitle": gname,
                 "is_live": ch_live,
-                "image": {"url": ch["logo"], "height": 480, "width": 640,
+                "sport": gname,
+                "home_logo": logo,
+                "away_logo": "",
+                "image": {"url": logo, "height": 480, "width": 640,
                           "display": "cover", "shape": "square"},
                 "type": "single",
                 "display": "thumbnail-only",
+                "labels": [{"position": "top-left", "text": "Live",
+                            "color": "#EF4444", "text_color": "#FFFFFF"}] if ch_live else [],
                 "sources": [{
                     "id": f"{cid}-source",
                     "name": provider_name,
                     "contents": [{"id": f"{cid}-content", "name": cname, "streams": streams}],
                 }],
             }
-            if ch_live:
-                channel["labels"] = [{"position": "top-left", "text": "Live",
-                                      "color": "#EF4444", "text_color": "#FFFFFF"}]
             channels.append(channel)
         out_groups.append({"id": f"{pid}-group-{gi}", "name": gname,
                            "display": "vertical", "grid_number": grid, "channels": channels})
 
-    provider = {"id": pid, "name": provider_name, "groups": out_groups}
-    if source_url:
-        provider["url"] = source_url
+    now = datetime.now().astimezone().isoformat(timespec="seconds")
+    provider = {"id": pid, "name": provider_name, "url": source_url or "https://www.youtube.com/",
+                "generated_at": now, "crawl_status": "ok", "groups": out_groups}
     return {
         "id": slug(list_name),
         "name": list_name,
-        "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+        "generated_at": now,
         "groups": [],
         "providers": [provider],
     }
