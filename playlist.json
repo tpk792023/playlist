@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-04T17:29:41+00:00",
+  "generated_at": "2026-12-05T00:17:52+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-04T17:29:41+00:00",
+      "generated_at": "2026-12-05T00:17:52+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -475,6 +475,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-12",
+              "name": "Người Việt tại Pháp thích ứng với lạm phát | VTV4",
+              "subtitle": "VTV4",
+              "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/iJTm2RTAZHY/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/iJTm2RTAZHY/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-12-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-12-content",
+                      "name": "Người Việt tại Pháp thích ứng với lạm phát | VTV4",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-12-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=iJTm2RTAZHY"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-13",
+              "name": "Tháo gỡ vướng mắc tạm hoãn xuất cảnh vì nợ thuế | VTV4",
+              "subtitle": "VTV4",
+              "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/wmd6tZEJVsQ/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/wmd6tZEJVsQ/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-13-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-13-content",
+                      "name": "Tháo gỡ vướng mắc tạm hoãn xuất cảnh vì nợ thuế | VTV4",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-13-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=wmd6tZEJVsQ"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-14",
               "name": "Triệt phá đường dây tạo và phát tán mã độc xuyên biên giới | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
@@ -493,15 +573,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-12-source",
+                  "id": "truyen-hinh-youtube-14-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-12-content",
+                      "id": "truyen-hinh-youtube-14-content",
                       "name": "Triệt phá đường dây tạo và phát tán mã độc xuyên biên giới | VTV4",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-12-stream-0",
+                          "id": "truyen-hinh-youtube-14-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=_6KseK1b2ic"
@@ -514,7 +594,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-13",
+              "id": "truyen-hinh-youtube-15",
               "name": "Phó Thủ tướng Hồ Quốc Dũng tiếp Phó Chủ tịch Tập đoàn SpaceX, Hoa Kỳ | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
@@ -533,15 +613,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-13-source",
+                  "id": "truyen-hinh-youtube-15-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-13-content",
+                      "id": "truyen-hinh-youtube-15-content",
                       "name": "Phó Thủ tướng Hồ Quốc Dũng tiếp Phó Chủ tịch Tập đoàn SpaceX, Hoa Kỳ | VTV4",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-13-stream-0",
+                          "id": "truyen-hinh-youtube-15-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=YyWhURUGsRY"
@@ -554,7 +634,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-14",
+              "id": "truyen-hinh-youtube-16",
               "name": "Trao cơ hội chia sẻ và hòa nhập cho trẻ tự kỷ qua hội họa | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
@@ -573,98 +653,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-14-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-14-content",
-                      "name": "Trao cơ hội chia sẻ và hòa nhập cho trẻ tự kỷ qua hội họa | VTV4",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-14-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=58KOLNOGYWI"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-15",
-              "name": "Lễ hội đèn lồng quốc tế thắp sáng Hội An | VTV4",
-              "subtitle": "VTV4",
-              "is_live": false,
-              "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/7y9AEVw3vbM/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/7y9AEVw3vbM/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-15-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-15-content",
-                      "name": "Lễ hội đèn lồng quốc tế thắp sáng Hội An | VTV4",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-15-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=7y9AEVw3vbM"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-16",
-              "name": "Du lịch Việt Nam lập kỷ lục đón khách quốc tế | VTV4",
-              "subtitle": "VTV4",
-              "is_live": false,
-              "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/2Y3lQBgeJuU/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/2Y3lQBgeJuU/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-16-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-16-content",
-                      "name": "Du lịch Việt Nam lập kỷ lục đón khách quốc tế | VTV4",
+                      "name": "Trao cơ hội chia sẻ và hòa nhập cho trẻ tự kỷ qua hội họa | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-16-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=2Y3lQBgeJuU"
+                            "url": "https://www.youtube.com/watch?v=58KOLNOGYWI"
                           }
                         }
                       ]
@@ -1099,6 +1099,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
+              "name": "60 Giây Chiều - Ngày 04/12/2026 | HTV Tin tức",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/pT0ej0hJjuI/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/pT0ej0hJjuI/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-27-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-27-content",
+                      "name": "60 Giây Chiều - Ngày 04/12/2026 | HTV Tin tức",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=pT0ej0hJjuI"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-28",
               "name": "NATO KÊU GỌI TĂNG VIỆN TRỢ CHO UCRAINA | TIN THẾ GIỚI 24 GIỜ NGÀY 04/12/2026",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1117,15 +1157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-27-source",
+                  "id": "truyen-hinh-youtube-28-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-27-content",
+                      "id": "truyen-hinh-youtube-28-content",
                       "name": "NATO KÊU GỌI TĂNG VIỆN TRỢ CHO UCRAINA | TIN THẾ GIỚI 24 GIỜ NGÀY 04/12/2026",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=AG7wIBd9WC4"
@@ -1138,7 +1178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-28",
+              "id": "truyen-hinh-youtube-29",
               "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 04/12/2026 | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1157,15 +1197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-28-source",
+                  "id": "truyen-hinh-youtube-29-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-28-content",
+                      "id": "truyen-hinh-youtube-29-content",
                       "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 04/12/2026 | HTV TIN TỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=xyDhhh2PtS0"
@@ -1178,7 +1218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-29",
+              "id": "truyen-hinh-youtube-30",
               "name": "NGÔI NHÀ ĐỨC TRANG TRÍ 650 CÂY THÔNG GIÁNG SINH",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1197,58 +1237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-29-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-29-content",
-                      "name": "NGÔI NHÀ ĐỨC TRANG TRÍ 650 CÂY THÔNG GIÁNG SINH",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-29-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=1UhdnHeYKL8"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-30",
-              "name": "BĂNG BĂNG VỀ ĐÍCH 10.000M NỮ, NGUYỄN THỊ OANH GIÀNH HCV THỨ BA",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/qWyJMDR0b9M/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/qWyJMDR0b9M/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-30-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-30-content",
-                      "name": "BĂNG BĂNG VỀ ĐÍCH 10.000M NỮ, NGUYỄN THỊ OANH GIÀNH HCV THỨ BA",
+                      "name": "NGÔI NHÀ ĐỨC TRANG TRÍ 650 CÂY THÔNG GIÁNG SINH",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=qWyJMDR0b9M"
+                            "url": "https://www.youtube.com/watch?v=1UhdnHeYKL8"
                           }
                         }
                       ]
