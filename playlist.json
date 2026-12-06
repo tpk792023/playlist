@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-05T19:37:09+00:00",
+  "generated_at": "2026-12-06T01:57:28+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-05T19:37:09+00:00",
+      "generated_at": "2026-12-06T01:57:28+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,6 +19,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
+              "name": "BẢN TIN SÁNG 06/12: Quảng Ngãi: Khẩn trương tìm học sinh mất tích ở tràn An Phú | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/io2TvbSl1pg/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/io2TvbSl1pg/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-1-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-1-content",
+                      "name": "BẢN TIN SÁNG 06/12: Quảng Ngãi: Khẩn trương tìm học sinh mất tích ở tràn An Phú | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=io2TvbSl1pg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-2",
+              "name": "Thời tiết ngày 06/12: Bắc Bộ tiếp tục nắng nóng bất thường, Nam Bộ chiều tối có mưa giông | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/loxBdmkxKAc/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/loxBdmkxKAc/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-2-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-2-content",
+                      "name": "Thời tiết ngày 06/12: Bắc Bộ tiếp tục nắng nóng bất thường, Nam Bộ chiều tối có mưa giông | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=loxBdmkxKAc"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-3",
               "name": "Thật - Giả, Kiểm chứng: Nhận diện đúng nguy cơ từ đồng hồ thông minh của trẻ | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -37,15 +117,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-1-source",
+                  "id": "truyen-hinh-youtube-3-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-1-content",
+                      "id": "truyen-hinh-youtube-3-content",
                       "name": "Thật - Giả, Kiểm chứng: Nhận diện đúng nguy cơ từ đồng hồ thông minh của trẻ | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=KDc9a7C_XJw"
@@ -58,7 +138,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-2",
+              "id": "truyen-hinh-youtube-4",
               "name": "Vì sao Mỹ đề xuất cải tổ toàn diện thực đơn học đường? | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -77,15 +157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-2-source",
+                  "id": "truyen-hinh-youtube-4-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-2-content",
+                      "id": "truyen-hinh-youtube-4-content",
                       "name": "Vì sao Mỹ đề xuất cải tổ toàn diện thực đơn học đường? | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=MI8qWwkILB4"
@@ -98,7 +178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-3",
+              "id": "truyen-hinh-youtube-5",
               "name": "Thi cuối kỳ: Từ chuyện “nội bộ” thành “thước đo chung” | Điểm chạm chính sách | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -117,15 +197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-3-source",
+                  "id": "truyen-hinh-youtube-5-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-3-content",
+                      "id": "truyen-hinh-youtube-5-content",
                       "name": "Thi cuối kỳ: Từ chuyện “nội bộ” thành “thước đo chung” | Điểm chạm chính sách | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-3-stream-0",
+                          "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=XeVARAGRXyo"
@@ -138,7 +218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-4",
+              "id": "truyen-hinh-youtube-6",
               "name": "Thời sự toàn cảnh tối 05/12: Báo chí quốc tế ca ngợi \"người hùng bình dị\" cứu người ở Đà Nẵng",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -157,98 +237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-4-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-4-content",
-                      "name": "Thời sự toàn cảnh tối 05/12: Báo chí quốc tế ca ngợi \"người hùng bình dị\" cứu người ở Đà Nẵng",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-4-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=rHVK911xYBk"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-5",
-              "name": "Hơn 46% dân số Việt Nam chưa được sử dụng nước sạch đạt tiêu chuẩn của Bộ Y tế | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/Oz2OyHG3JbI/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/Oz2OyHG3JbI/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-5-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-5-content",
-                      "name": "Hơn 46% dân số Việt Nam chưa được sử dụng nước sạch đạt tiêu chuẩn của Bộ Y tế | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-5-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=Oz2OyHG3JbI"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-6",
-              "name": "Báo chí quốc tế ca ngợi \"người hùng bình dị\" cứu người trước mũi tàu hỏa ở Đà Nẵng | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/3jaecevB5GM/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/3jaecevB5GM/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-6-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "Báo chí quốc tế ca ngợi \"người hùng bình dị\" cứu người trước mũi tàu hỏa ở Đà Nẵng | VTV24",
+                      "name": "Thời sự toàn cảnh tối 05/12: Báo chí quốc tế ca ngợi \"người hùng bình dị\" cứu người ở Đà Nẵng",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=3jaecevB5GM"
+                            "url": "https://www.youtube.com/watch?v=rHVK911xYBk"
                           }
                         }
                       ]
@@ -1099,6 +1099,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
+              "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 06/12/2026 | HTV NewZ | HTV TIN TỨC",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/1uHK8tmhh_I/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/1uHK8tmhh_I/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-27-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-27-content",
+                      "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 06/12/2026 | HTV NewZ | HTV TIN TỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=1uHK8tmhh_I"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-28",
               "name": "MÁY BAY CHIẾN ĐẤU F-16 CỦA MỸ RƠI GẦN EO BIỂN HORMUZ | TIN THẾ GIỚI 24 GIỜ NGÀY 05/12/2026",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1117,15 +1157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-27-source",
+                  "id": "truyen-hinh-youtube-28-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-27-content",
+                      "id": "truyen-hinh-youtube-28-content",
                       "name": "MÁY BAY CHIẾN ĐẤU F-16 CỦA MỸ RƠI GẦN EO BIỂN HORMUZ | TIN THẾ GIỚI 24 GIỜ NGÀY 05/12/2026",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=qczG1gAyfd8"
@@ -1138,7 +1178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-28",
+              "id": "truyen-hinh-youtube-29",
               "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 05/12/2026 | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1157,15 +1197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-28-source",
+                  "id": "truyen-hinh-youtube-29-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-28-content",
+                      "id": "truyen-hinh-youtube-29-content",
                       "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 05/12/2026 | HTV TIN TỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=dI7TYMgXHeI"
@@ -1178,7 +1218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-29",
+              "id": "truyen-hinh-youtube-30",
               "name": "GHI NHẬN CA MẮC BỆNH DO NÃO MÔ CẦU Ở CÀ MAU, 307 NGƯỜI TIẾP XÚC ĐƯỢC DỰ PHÒNG",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1197,15 +1237,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-29-source",
+                  "id": "truyen-hinh-youtube-30-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-29-content",
+                      "id": "truyen-hinh-youtube-30-content",
                       "name": "GHI NHẬN CA MẮC BỆNH DO NÃO MÔ CẦU Ở CÀ MAU, 307 NGƯỜI TIẾP XÚC ĐƯỢC DỰ PHÒNG",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-29-stream-0",
+                          "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=nP9E3Yauoxk"
@@ -1218,7 +1258,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-30",
+              "id": "truyen-hinh-youtube-31",
               "name": "KHÔNG THỂ BỎ LỠ DIỄN BIẾN HẤP DẪN CỦA MÔN CỜ VÂY TẠI ĐẠI HỘI THỂ THAO TOÀN QUỐC 2026",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1237,58 +1277,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-30-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-30-content",
-                      "name": "KHÔNG THỂ BỎ LỠ DIỄN BIẾN HẤP DẪN CỦA MÔN CỜ VÂY TẠI ĐẠI HỘI THỂ THAO TOÀN QUỐC 2026",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-30-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ZTiBCnMOKVk"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-31",
-              "name": "CẢNH BÁO NGUY CƠ TAI NẠN KHI CỐ TÌNH VƯỢT RÀO CHẮN CỐNG NGĂN TRIỀU",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/_JDTrPv1ss0/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/_JDTrPv1ss0/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-31-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-31-content",
-                      "name": "CẢNH BÁO NGUY CƠ TAI NẠN KHI CỐ TÌNH VƯỢT RÀO CHẮN CỐNG NGĂN TRIỀU",
+                      "name": "KHÔNG THỂ BỎ LỠ DIỄN BIẾN HẤP DẪN CỦA MÔN CỜ VÂY TẠI ĐẠI HỘI THỂ THAO TOÀN QUỐC 2026",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-31-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=_JDTrPv1ss0"
+                            "url": "https://www.youtube.com/watch?v=ZTiBCnMOKVk"
                           }
                         }
                       ]
@@ -1723,6 +1723,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-42",
+              "name": "Hiền cùng với Vũ một nhà, giản đơn mà vẫn chan hòa tình yêu | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/yc8_z_L1gCU/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/yc8_z_L1gCU/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-42-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-42-content",
+                      "name": "Hiền cùng với Vũ một nhà, giản đơn mà vẫn chan hòa tình yêu | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=yc8_z_L1gCU"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-43",
               "name": "NỖI ĐAU KÝ ỨC - Tập 18[2]: Nga thì được cưng chiều hết mực, Diệp lại bị ông Tùng, bà Thục lạnh nhạt",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,15 +1781,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
+                  "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-42-content",
+                      "id": "truyen-hinh-youtube-43-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 18[2]: Nga thì được cưng chiều hết mực, Diệp lại bị ông Tùng, bà Thục lạnh nhạt",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=LvuXODtSK8M"
@@ -1762,7 +1802,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-43",
+              "id": "truyen-hinh-youtube-44",
               "name": "NỖI ĐAU KÝ ỨC - Tập 18[1]: Tùng báo hung tin, còn buông lời cay độc khiến Hiền rơi vào tuyệt vọng",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1781,15 +1821,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-43-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-43-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 18[1]: Tùng báo hung tin, còn buông lời cay độc khiến Hiền rơi vào tuyệt vọng",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=SQITS_hDWRA"
@@ -1802,7 +1842,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-44",
+              "id": "truyen-hinh-youtube-45",
               "name": "NỖI ĐAU KÝ ỨC Tập 18 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1821,15 +1861,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-44-source",
+                  "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-44-content",
+                      "id": "truyen-hinh-youtube-45-content",
                       "name": "NỖI ĐAU KÝ ỨC Tập 18 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-44-stream-0",
+                          "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=i9amlc7F6HI"
@@ -1842,7 +1882,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-45",
+              "id": "truyen-hinh-youtube-46",
               "name": "Trong nhà có chị có em, Tấm là Ngọc Diệp, Cám là Thiên Nga | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1861,58 +1901,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-45-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-45-content",
-                      "name": "Trong nhà có chị có em, Tấm là Ngọc Diệp, Cám là Thiên Nga | NỖI ĐAU KÝ ỨC",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-45-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=R-r306Oork8"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-46",
-              "name": "NỖI ĐAU KÝ ỨC - Tập 17[3]: Vì đứa con trong bụng, Hiền quyết tâm mạnh mẽ vượt qua mọi sóng gió",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/mRflgAJC9A0/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/mRflgAJC9A0/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-46-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-46-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 17[3]: Vì đứa con trong bụng, Hiền quyết tâm mạnh mẽ vượt qua mọi sóng gió",
+                      "name": "Trong nhà có chị có em, Tấm là Ngọc Diệp, Cám là Thiên Nga | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-46-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=mRflgAJC9A0"
+                            "url": "https://www.youtube.com/watch?v=R-r306Oork8"
                           }
                         }
                       ]
