@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-06T19:34:57+00:00",
+  "generated_at": "2026-12-07T02:09:12+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-06T19:34:57+00:00",
+      "generated_at": "2026-12-07T02:09:12+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,6 +19,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
+              "name": "Thế giới toàn cảnh 07/12: Cảnh báo căng thẳng Iran - Mỹ vượt tầm kiểm soát | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/cBaw5XFhYSY/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/cBaw5XFhYSY/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-1-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-1-content",
+                      "name": "Thế giới toàn cảnh 07/12: Cảnh báo căng thẳng Iran - Mỹ vượt tầm kiểm soát | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=cBaw5XFhYSY"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-2",
+              "name": "Thời tiết ngày 06/12: Bắc Bộ và Bắc Trung Bộ tiếp tục nóng giữa mùa đông, Nam Bộ chiều tối mưa giông",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/rhZqdAaoEBs/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/rhZqdAaoEBs/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-2-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-2-content",
+                      "name": "Thời tiết ngày 06/12: Bắc Bộ và Bắc Trung Bộ tiếp tục nóng giữa mùa đông, Nam Bộ chiều tối mưa giông",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=rhZqdAaoEBs"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-3",
               "name": "Thật - Giả, Kiểm chứng: Cảnh báo thủ đoạn bẻ khóa sinh trắc học chiếm đoạt tài sản  | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -37,15 +117,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-1-source",
+                  "id": "truyen-hinh-youtube-3-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-1-content",
+                      "id": "truyen-hinh-youtube-3-content",
                       "name": "Thật - Giả, Kiểm chứng: Cảnh báo thủ đoạn bẻ khóa sinh trắc học chiếm đoạt tài sản  | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=Iun-Qo6Osek"
@@ -58,7 +138,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-2",
+              "id": "truyen-hinh-youtube-4",
               "name": "Hệ lụy cho thuê tài khoản ngân hàng để phục vụ hoạt động luân chuyển tiền phạm tội | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -77,15 +157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-2-source",
+                  "id": "truyen-hinh-youtube-4-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-2-content",
+                      "id": "truyen-hinh-youtube-4-content",
                       "name": "Hệ lụy cho thuê tài khoản ngân hàng để phục vụ hoạt động luân chuyển tiền phạm tội | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=OTJImUD-afo"
@@ -98,7 +178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-3",
+              "id": "truyen-hinh-youtube-5",
               "name": "Thời sự toàn cảnh tối 06/12: 80 năm vang mãi \"Lời thề non sông\" | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -117,15 +197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-3-source",
+                  "id": "truyen-hinh-youtube-5-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-3-content",
+                      "id": "truyen-hinh-youtube-5-content",
                       "name": "Thời sự toàn cảnh tối 06/12: 80 năm vang mãi \"Lời thề non sông\" | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-3-stream-0",
+                          "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=ZAclZpAIW2Y"
@@ -138,7 +218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-4",
+              "id": "truyen-hinh-youtube-6",
               "name": "Miền Bắc nóng kỷ lục trong tháng 12 | Cụm tin | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -157,98 +237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-4-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-4-content",
-                      "name": "Miền Bắc nóng kỷ lục trong tháng 12 | Cụm tin | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-4-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=5eSWSYDsRs4"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-5",
-              "name": "Bảo tồn di sản trong phát triển đô thị tại Thủ đô Matxcơva, Liên bang Nga | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/MoyM5HrCmKw/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/MoyM5HrCmKw/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-5-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-5-content",
-                      "name": "Bảo tồn di sản trong phát triển đô thị tại Thủ đô Matxcơva, Liên bang Nga | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-5-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=MoyM5HrCmKw"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-6",
-              "name": "Điểm tuần: Những mảng màu | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/cVxSc9Kg4Eg/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/cVxSc9Kg4Eg/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-6-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "Điểm tuần: Những mảng màu | VTV24",
+                      "name": "Miền Bắc nóng kỷ lục trong tháng 12 | Cụm tin | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=cVxSc9Kg4Eg"
+                            "url": "https://www.youtube.com/watch?v=5eSWSYDsRs4"
                           }
                         }
                       ]
@@ -1099,6 +1099,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
+              "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 07/12/2026 | HTV NewZ | HTV TIN TỨC",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/6KjkAr73-qk/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/6KjkAr73-qk/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-27-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-27-content",
+                      "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 07/12/2026 | HTV NewZ | HTV TIN TỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=6KjkAr73-qk"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-28",
+              "name": "BÀI CA DỰ BÁO THỊ TRƯỜNG A.I. NGÀY 7/12",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/vXux4V1y228/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/vXux4V1y228/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-28-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-28-content",
+                      "name": "BÀI CA DỰ BÁO THỊ TRƯỜNG A.I. NGÀY 7/12",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=vXux4V1y228"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-29",
               "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 06/12/2026 | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1117,15 +1197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-27-source",
+                  "id": "truyen-hinh-youtube-29-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-27-content",
+                      "id": "truyen-hinh-youtube-29-content",
                       "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 06/12/2026 | HTV TIN TỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=hyQMi9QY3n4"
@@ -1138,7 +1218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-28",
+              "id": "truyen-hinh-youtube-30",
               "name": "SÂN KHẤU CỦA NHỮNG NGƯỜI KHÁC BIỆT VỀ THẦN KINH ĐẾN PARIS",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1157,15 +1237,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-28-source",
+                  "id": "truyen-hinh-youtube-30-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-28-content",
+                      "id": "truyen-hinh-youtube-30-content",
                       "name": "SÂN KHẤU CỦA NHỮNG NGƯỜI KHÁC BIỆT VỀ THẦN KINH ĐẾN PARIS",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=9ZXqvP3v1b8"
@@ -1178,7 +1258,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-29",
+              "id": "truyen-hinh-youtube-31",
               "name": "CÔNG THỨC BÍ MẬT TẠO NÊN BÁNH GỪNG TRỨ DANH CỦA ĐỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1197,98 +1277,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-29-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-29-content",
-                      "name": "CÔNG THỨC BÍ MẬT TẠO NÊN BÁNH GỪNG TRỨ DANH CỦA ĐỨC",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-29-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ETsDgKjo9eA"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-30",
-              "name": "DỰ BÁO THỜI TIẾT NGÀY 7/12/2026",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/BBJG_qaVQQc/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/BBJG_qaVQQc/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-30-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-30-content",
-                      "name": "DỰ BÁO THỜI TIẾT NGÀY 7/12/2026",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-30-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=BBJG_qaVQQc"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-31",
-              "name": "ĐIỂM ĐẾN CHO TẤT CẢ | CHỦ ĐỘNG CHĂM LO TẾT CHO CÔNG NHÂN",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/rc2bIzJE-2g/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/rc2bIzJE-2g/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-31-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-31-content",
-                      "name": "ĐIỂM ĐẾN CHO TẤT CẢ | CHỦ ĐỘNG CHĂM LO TẾT CHO CÔNG NHÂN",
+                      "name": "CÔNG THỨC BÍ MẬT TẠO NÊN BÁNH GỪNG TRỨ DANH CỦA ĐỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-31-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=rc2bIzJE-2g"
+                            "url": "https://www.youtube.com/watch?v=ETsDgKjo9eA"
                           }
                         }
                       ]
