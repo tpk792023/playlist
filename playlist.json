@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-16T16:24:11+00:00",
+  "generated_at": "2026-12-16T23:37:10+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-16T16:24:11+00:00",
+      "generated_at": "2026-12-16T23:37:10+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -227,46 +227,6 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-6",
-              "name": "Sống lang thang, ăn đồ thừa qua ngày, chàng trai mồ côi vẫn dành hết tiền cho những người khó khăn!",
-              "subtitle": "VTV3 - Olympia & Gameshow",
-              "is_live": false,
-              "sport": "VTV3 - Olympia & Gameshow",
-              "home_logo": "https://i.ytimg.com/vi/-bo9bCoISAA/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/-bo9bCoISAA/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-6-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-6-content",
-                      "name": "Sống lang thang, ăn đồ thừa qua ngày, chàng trai mồ côi vẫn dành hết tiền cho những người khó khăn!",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-6-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=-bo9bCoISAA"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-7",
               "name": "Gì thế nhỉ? 16/12: Hết thương cạn nhớ I VTV3",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
@@ -285,18 +245,58 @@
               "labels": [],
               "sources": [
                 {
+                  "id": "truyen-hinh-youtube-6-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-6-content",
+                      "name": "Gì thế nhỉ? 16/12: Hết thương cạn nhớ I VTV3",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-6-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=LJ1suKH43Rg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-7",
+              "name": "Sống lang thang, ăn đồ thừa qua ngày, chàng trai mồ côi vẫn dành hết tiền cho những người khó khăn!",
+              "subtitle": "VTV3 - Olympia & Gameshow",
+              "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/-bo9bCoISAA/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/-bo9bCoISAA/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
                   "id": "truyen-hinh-youtube-7-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-7-content",
-                      "name": "Gì thế nhỉ? 16/12: Hết thương cạn nhớ I VTV3",
+                      "name": "Sống lang thang, ăn đồ thừa qua ngày, chàng trai mồ côi vẫn dành hết tiền cho những người khó khăn!",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-7-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=LJ1suKH43Rg"
+                            "url": "https://www.youtube.com/watch?v=-bo9bCoISAA"
                           }
                         }
                       ]
@@ -435,6 +435,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-11",
+              "name": "Cơ hội mới cho thương mại và đầu tư Việt Nam - Hoa Kỳ | VTV4",
+              "subtitle": "VTV4",
+              "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/jdqGAq8hcFQ/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/jdqGAq8hcFQ/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-11-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-11-content",
+                      "name": "Cơ hội mới cho thương mại và đầu tư Việt Nam - Hoa Kỳ | VTV4",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-11-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=jdqGAq8hcFQ"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-12",
+              "name": "Tổng Bí thư, Chủ tịch nước gặp gỡ lãnh đạo cấp cao các nước lại Hội nghị Thượng đỉnh G20 | VTV4",
+              "subtitle": "VTV4",
+              "is_live": false,
+              "sport": "VTV4",
+              "home_logo": "https://i.ytimg.com/vi/7jPGl01UlsE/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/7jPGl01UlsE/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-12-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-12-content",
+                      "name": "Tổng Bí thư, Chủ tịch nước gặp gỡ lãnh đạo cấp cao các nước lại Hội nghị Thượng đỉnh G20 | VTV4",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-12-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=7jPGl01UlsE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-13",
               "name": "Đoàn công tác kiều bào thăm và làm việc với Bộ Tư lệnh Vùng 4 Hải quân | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
@@ -453,15 +533,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-11-source",
+                  "id": "truyen-hinh-youtube-13-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-11-content",
+                      "id": "truyen-hinh-youtube-13-content",
                       "name": "Đoàn công tác kiều bào thăm và làm việc với Bộ Tư lệnh Vùng 4 Hải quân | VTV4",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-11-stream-0",
+                          "id": "truyen-hinh-youtube-13-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=ZIopQsr_neA"
@@ -474,7 +554,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-12",
+              "id": "truyen-hinh-youtube-14",
               "name": "Đường bay Hà Nội - TP. Hồ Chí Minh đông khách hàng đầu thế giới | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
@@ -493,15 +573,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-12-source",
+                  "id": "truyen-hinh-youtube-14-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-12-content",
+                      "id": "truyen-hinh-youtube-14-content",
                       "name": "Đường bay Hà Nội - TP. Hồ Chí Minh đông khách hàng đầu thế giới | VTV4",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-12-stream-0",
+                          "id": "truyen-hinh-youtube-14-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=Kl8Q51n1Gzg"
@@ -514,7 +594,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-13",
+              "id": "truyen-hinh-youtube-15",
               "name": "Điều gì tưởng chừng quen thuộc ở Việt Nam nhưng lại trở nên mới mẻ trong mắt bạn bè quốc tế? | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
@@ -533,98 +613,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-13-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-13-content",
-                      "name": "Điều gì tưởng chừng quen thuộc ở Việt Nam nhưng lại trở nên mới mẻ trong mắt bạn bè quốc tế? | VTV4",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-13-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=9D7_jeOQnco"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-14",
-              "name": "Công nghệ cho sự sống: điều trị trước khi chào đời | VTV4",
-              "subtitle": "VTV4",
-              "is_live": false,
-              "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/ugSCKukOVGU/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/ugSCKukOVGU/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-14-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-14-content",
-                      "name": "Công nghệ cho sự sống: điều trị trước khi chào đời | VTV4",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-14-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ugSCKukOVGU"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-15",
-              "name": "Rộn ràng lễ khai mạc Ngày hội Văn hóa dân tộc Mông lần thứ IV | VTV4",
-              "subtitle": "VTV4",
-              "is_live": false,
-              "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/acCZPwjSBXs/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/acCZPwjSBXs/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-15-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-15-content",
-                      "name": "Rộn ràng lễ khai mạc Ngày hội Văn hóa dân tộc Mông lần thứ IV | VTV4",
+                      "name": "Điều gì tưởng chừng quen thuộc ở Việt Nam nhưng lại trở nên mới mẻ trong mắt bạn bè quốc tế? | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-15-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=acCZPwjSBXs"
+                            "url": "https://www.youtube.com/watch?v=9D7_jeOQnco"
                           }
                         }
                       ]
@@ -1059,6 +1059,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-26",
+              "name": "60 Giây Sáng - Ngày 16/12/2026 | HTV Tin tức",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/GKIaSjxr6cM/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/GKIaSjxr6cM/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-26-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-26-content",
+                      "name": "60 Giây Sáng - Ngày 16/12/2026 | HTV Tin tức",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-26-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=GKIaSjxr6cM"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-27",
               "name": "TỔNG THỐNG TRUMP CHỈ TRÍCH SỰ LÃNH ĐẠO CỦA TỔNG THỐNG UCRAINA | TIN THẾ GIỚI 24 GIỜ NGÀY 16/12/2026",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1077,15 +1117,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-26-source",
+                  "id": "truyen-hinh-youtube-27-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-26-content",
+                      "id": "truyen-hinh-youtube-27-content",
                       "name": "TỔNG THỐNG TRUMP CHỈ TRÍCH SỰ LÃNH ĐẠO CỦA TỔNG THỐNG UCRAINA | TIN THẾ GIỚI 24 GIỜ NGÀY 16/12/2026",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-26-stream-0",
+                          "id": "truyen-hinh-youtube-27-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=HYQiVUHF1A8"
@@ -1098,7 +1138,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-27",
+              "id": "truyen-hinh-youtube-28",
               "name": "MỸ VÀ ẤN ĐỘ KÝ THỎA THUẬN THƯƠNG MẠI 500 TỶ USD",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1117,15 +1157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-27-source",
+                  "id": "truyen-hinh-youtube-28-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-27-content",
+                      "id": "truyen-hinh-youtube-28-content",
                       "name": "MỸ VÀ ẤN ĐỘ KÝ THỎA THUẬN THƯƠNG MẠI 500 TỶ USD",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=tyIa_WPoZhs"
@@ -1138,7 +1178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-28",
+              "id": "truyen-hinh-youtube-29",
               "name": "NGƯỜI DÂN THỦ THIÊM NHẸ NHÕM SAU THÔNG TIN QUY HOẠCH KHU TÁI ĐỊNH CƯ",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1157,58 +1197,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-28-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-28-content",
-                      "name": "NGƯỜI DÂN THỦ THIÊM NHẸ NHÕM SAU THÔNG TIN QUY HOẠCH KHU TÁI ĐỊNH CƯ",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-28-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=Jax3KWXfA28"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-29",
-              "name": "CHÍNH QUYỀN THÀNH PHỐ NÓI GÌ TRƯỚC NỖI LO TÁI ĐỊNH CƯ CỦA NGƯỜI DÂN THỦ THIÊM?",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/nRQQW2h97JQ/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/nRQQW2h97JQ/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-29-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-29-content",
-                      "name": "CHÍNH QUYỀN THÀNH PHỐ NÓI GÌ TRƯỚC NỖI LO TÁI ĐỊNH CƯ CỦA NGƯỜI DÂN THỦ THIÊM?",
+                      "name": "NGƯỜI DÂN THỦ THIÊM NHẸ NHÕM SAU THÔNG TIN QUY HOẠCH KHU TÁI ĐỊNH CƯ",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=nRQQW2h97JQ"
+                            "url": "https://www.youtube.com/watch?v=Jax3KWXfA28"
                           }
                         }
                       ]
