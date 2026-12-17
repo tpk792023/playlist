@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-17T17:38:53+00:00",
+  "generated_at": "2026-12-17T21:34:16+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-17T17:38:53+00:00",
+      "generated_at": "2026-12-17T21:34:16+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -1026,86 +1026,6 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-25",
-              "name": "HTV CHÀO XUÂN 2027 - MỘT ĐÊM NGHỆ THUẬT VỚI NHIỀU CẢM XÚC",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/uE8DBFEDI_Y/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/uE8DBFEDI_Y/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-25-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-25-content",
-                      "name": "HTV CHÀO XUÂN 2027 - MỘT ĐÊM NGHỆ THUẬT VỚI NHIỀU CẢM XÚC",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-25-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=uE8DBFEDI_Y"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-26",
-              "name": "NHỘN NHỊP HTV CHÀO XUÂN 2027",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/1B_IxSoPDCA/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/1B_IxSoPDCA/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-26-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-26-content",
-                      "name": "NHỘN NHỊP HTV CHÀO XUÂN 2027",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-26-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=1B_IxSoPDCA"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-27",
               "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 17/12/2026 | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1124,18 +1044,98 @@
               "labels": [],
               "sources": [
                 {
+                  "id": "truyen-hinh-youtube-25-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-25-content",
+                      "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 17/12/2026 | HTV TIN TỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-25-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=2Z9KUNjlTl4"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-26",
+              "name": "HTV CHÀO XUÂN 2027 - MỘT ĐÊM NGHỆ THUẬT VỚI NHIỀU CẢM XÚC",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/uE8DBFEDI_Y/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/uE8DBFEDI_Y/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-26-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-26-content",
+                      "name": "HTV CHÀO XUÂN 2027 - MỘT ĐÊM NGHỆ THUẬT VỚI NHIỀU CẢM XÚC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-26-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=uE8DBFEDI_Y"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-27",
+              "name": "NHỘN NHỊP HTV CHÀO XUÂN 2027",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/1B_IxSoPDCA/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/1B_IxSoPDCA/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
                   "id": "truyen-hinh-youtube-27-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-27-content",
-                      "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 17/12/2026 | HTV TIN TỨC",
+                      "name": "NHỘN NHỊP HTV CHÀO XUÂN 2027",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-27-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=2Z9KUNjlTl4"
+                            "url": "https://www.youtube.com/watch?v=1B_IxSoPDCA"
                           }
                         }
                       ]
