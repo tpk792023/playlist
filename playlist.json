@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-18T02:55:18+00:00",
+  "generated_at": "2026-12-18T08:57:23+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-18T02:55:18+00:00",
+      "generated_at": "2026-12-18T08:57:23+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,14 +19,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
-              "name": "Thế giới toàn cảnh ngày 18/12: ECB tăng lãi suất để kiềm chế lạm phát | VTV24",
+              "name": "Dấu ấn 80 năm Ngày Toàn quốc kháng chiến | Cụm tin | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/dPCTlQwq6wc/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/jJUJcWk7H7o/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/dPCTlQwq6wc/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/jJUJcWk7H7o/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -42,13 +42,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-1-content",
-                      "name": "Thế giới toàn cảnh ngày 18/12: ECB tăng lãi suất để kiềm chế lạm phát | VTV24",
+                      "name": "Dấu ấn 80 năm Ngày Toàn quốc kháng chiến | Cụm tin | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-1-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=dPCTlQwq6wc"
+                            "url": "https://www.youtube.com/watch?v=jJUJcWk7H7o"
                           }
                         }
                       ]
@@ -59,14 +59,14 @@
             },
             {
               "id": "truyen-hinh-youtube-2",
-              "name": "Thời tiết ngày 18/12: Cuối tuần miền Bắc rét đậm, rét hại diện rộng, miền Trung mưa to | VTV24",
+              "name": "Cuba tăng cường chiến đấu trước nguy cơ bị Mỹ không kích | Cụm tin Quốc tế | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/zabghmVSVsg/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/-4CaC5SMbuw/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/zabghmVSVsg/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/-4CaC5SMbuw/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -82,13 +82,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-2-content",
-                      "name": "Thời tiết ngày 18/12: Cuối tuần miền Bắc rét đậm, rét hại diện rộng, miền Trung mưa to | VTV24",
+                      "name": "Cuba tăng cường chiến đấu trước nguy cơ bị Mỹ không kích | Cụm tin Quốc tế | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-2-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=zabghmVSVsg"
+                            "url": "https://www.youtube.com/watch?v=-4CaC5SMbuw"
                           }
                         }
                       ]
@@ -99,14 +99,14 @@
             },
             {
               "id": "truyen-hinh-youtube-3",
-              "name": "LANDSHOW –CHO THUÊ LƯU TRÚ – CỤC DIỆN MỚI CỦA THỊ TRƯỜNG CĂN HỘ",
+              "name": "Cận Tết: Tăng cường kiểm tra thực phẩm từ chợ đầu mối đến chợ trực tuyến | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/TVZhhGd96zI/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/8PmCrhlhCfs/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/TVZhhGd96zI/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/8PmCrhlhCfs/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -122,13 +122,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-3-content",
-                      "name": "LANDSHOW –CHO THUÊ LƯU TRÚ – CỤC DIỆN MỚI CỦA THỊ TRƯỜNG CĂN HỘ",
+                      "name": "Cận Tết: Tăng cường kiểm tra thực phẩm từ chợ đầu mối đến chợ trực tuyến | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=TVZhhGd96zI"
+                            "url": "https://www.youtube.com/watch?v=8PmCrhlhCfs"
                           }
                         }
                       ]
@@ -139,14 +139,14 @@
             },
             {
               "id": "truyen-hinh-youtube-4",
-              "name": "Hơn 630 kg pháo nổ trái phép bị thu giữ, 3 đối tượng bị khởi tố | Cụm tin  | VTV24",
+              "name": "Thời sự toàn cảnh trưa 18/12: Sẽ chỉnh sửa Chương trình giáo dục phổ thông 2018 | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/iuwIzV7UTH0/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/Z8dJmC-QW1E/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/iuwIzV7UTH0/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/Z8dJmC-QW1E/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -162,13 +162,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-4-content",
-                      "name": "Hơn 630 kg pháo nổ trái phép bị thu giữ, 3 đối tượng bị khởi tố | Cụm tin  | VTV24",
+                      "name": "Thời sự toàn cảnh trưa 18/12: Sẽ chỉnh sửa Chương trình giáo dục phổ thông 2018 | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=iuwIzV7UTH0"
+                            "url": "https://www.youtube.com/watch?v=Z8dJmC-QW1E"
                           }
                         }
                       ]
@@ -179,14 +179,14 @@
             },
             {
               "id": "truyen-hinh-youtube-5",
-              "name": "Thời sự toàn cảnh tối 17/12: \"Truy vết\" dòng tiền hàng nghìn tỷ đồng trong vụ án Nguyễn Ngọc Thủy",
+              "name": "TIN NÓNG 10 PHÚT 18/12: Khởi tố, bắt tạm giam 8 bị can liên quan đến phim bạo lực | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/otG0n9Bh-T8/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/csl9o_Hium4/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/otG0n9Bh-T8/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/csl9o_Hium4/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -202,13 +202,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-5-content",
-                      "name": "Thời sự toàn cảnh tối 17/12: \"Truy vết\" dòng tiền hàng nghìn tỷ đồng trong vụ án Nguyễn Ngọc Thủy",
+                      "name": "TIN NÓNG 10 PHÚT 18/12: Khởi tố, bắt tạm giam 8 bị can liên quan đến phim bạo lực | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=otG0n9Bh-T8"
+                            "url": "https://www.youtube.com/watch?v=csl9o_Hium4"
                           }
                         }
                       ]
@@ -219,14 +219,14 @@
             },
             {
               "id": "truyen-hinh-youtube-6",
-              "name": "Từ robot bảo tàng đến sân khấu 3D Mapping: Công nghệ đánh thức di sản Việt  | VTV24",
+              "name": "Sống cạnh cơ sở tái chế cao su, người dân lo ngại ô nhiễm | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/AYtAAFd7bmA/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/w_bGVHJegAc/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/AYtAAFd7bmA/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/w_bGVHJegAc/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -242,13 +242,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "Từ robot bảo tàng đến sân khấu 3D Mapping: Công nghệ đánh thức di sản Việt  | VTV24",
+                      "name": "Sống cạnh cơ sở tái chế cao su, người dân lo ngại ô nhiễm | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=AYtAAFd7bmA"
+                            "url": "https://www.youtube.com/watch?v=w_bGVHJegAc"
                           }
                         }
                       ]
@@ -267,6 +267,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-7",
+              "name": "Nam sinh Đất Tổ giành vòng nguyệt quế Olympia, mang cầu truyền hình về Phú Thọ dịp Giỗ Tổ Hùng Vương",
+              "subtitle": "VTV3 - Olympia & Gameshow",
+              "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/D7uhemS1PsA/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/D7uhemS1PsA/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-7-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-7-content",
+                      "name": "Nam sinh Đất Tổ giành vòng nguyệt quế Olympia, mang cầu truyền hình về Phú Thọ dịp Giỗ Tổ Hùng Vương",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-7-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=D7uhemS1PsA"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-8",
+              "name": "Nam thanh niên chui vào đống rác trốn kiểm tra nồng độ cồn, vẫn bị cảnh sát giao thông phát hiện!",
+              "subtitle": "VTV3 - Olympia & Gameshow",
+              "is_live": false,
+              "sport": "VTV3 - Olympia & Gameshow",
+              "home_logo": "https://i.ytimg.com/vi/F5gGo0Jxj48/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/F5gGo0Jxj48/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-8-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-8-content",
+                      "name": "Nam thanh niên chui vào đống rác trốn kiểm tra nồng độ cồn, vẫn bị cảnh sát giao thông phát hiện!",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-8-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=F5gGo0Jxj48"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-9",
               "name": "Gì thế nhỉ? 17/12: Phá \"khoá\" tình yêu I VTV3",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
@@ -285,22 +365,22 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-7-source",
+                  "id": "truyen-hinh-youtube-9-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-7-content",
+                      "id": "truyen-hinh-youtube-9-content",
                       "name": "Gì thế nhỉ? 17/12: Phá \"khoá\" tình yêu I VTV3",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-7-stream-0",
+                          "id": "truyen-hinh-youtube-9-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=96U7VQPVVEs"
                           }
                         },
                         {
-                          "id": "truyen-hinh-youtube-7-stream-1",
+                          "id": "truyen-hinh-youtube-9-stream-1",
                           "name": "Server 2",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=0w_GiKst_Ko"
@@ -313,7 +393,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-8",
+              "id": "truyen-hinh-youtube-10",
               "name": "Nam sinh Olympia khiến MC Khánh Vy cười tít mắt với màn “nịnh” cực khéo ngay trên sóng truyền hình!",
               "subtitle": "VTV3 - Olympia & Gameshow",
               "is_live": false,
@@ -332,98 +412,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-8-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-8-content",
-                      "name": "Nam sinh Olympia khiến MC Khánh Vy cười tít mắt với màn “nịnh” cực khéo ngay trên sóng truyền hình!",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-8-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=G9GnMHd5Xzk"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-9",
-              "name": "Trổ tài đọc suy nghĩ, nam sinh Olympia bất ngờ “troll” MC Khánh Vy ngay trên sóng truyền hình!",
-              "subtitle": "VTV3 - Olympia & Gameshow",
-              "is_live": false,
-              "sport": "VTV3 - Olympia & Gameshow",
-              "home_logo": "https://i.ytimg.com/vi/FTBCHtyzIMU/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/FTBCHtyzIMU/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-9-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-9-content",
-                      "name": "Trổ tài đọc suy nghĩ, nam sinh Olympia bất ngờ “troll” MC Khánh Vy ngay trên sóng truyền hình!",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-9-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=FTBCHtyzIMU"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-10",
-              "name": "Không cần nhìn điện thoại, AI vẫn có thể đoán trúng mật khẩu bằng cách quan sát chuyển động ngón tay",
-              "subtitle": "VTV3 - Olympia & Gameshow",
-              "is_live": false,
-              "sport": "VTV3 - Olympia & Gameshow",
-              "home_logo": "https://i.ytimg.com/vi/8Ynt5dZjDjA/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/8Ynt5dZjDjA/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-10-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-10-content",
-                      "name": "Không cần nhìn điện thoại, AI vẫn có thể đoán trúng mật khẩu bằng cách quan sát chuyển động ngón tay",
+                      "name": "Nam sinh Olympia khiến MC Khánh Vy cười tít mắt với màn “nịnh” cực khéo ngay trên sóng truyền hình!",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-10-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=8Ynt5dZjDjA"
+                            "url": "https://www.youtube.com/watch?v=G9GnMHd5Xzk"
                           }
                         }
                       ]
@@ -858,6 +858,126 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-21",
+              "name": "Bữa sáng đi học của trẻ con bản Gió | Tình Khúc Bản Gió | Tập 03",
+              "subtitle": "VTV Giải Trí - Phim",
+              "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/MQSLC6cF5V4/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/MQSLC6cF5V4/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-21-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-21-content",
+                      "name": "Bữa sáng đi học của trẻ con bản Gió | Tình Khúc Bản Gió | Tập 03",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-21-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=MQSLC6cF5V4"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-22",
+              "name": "Preview Mặt trời không lặn | Tập 03",
+              "subtitle": "VTV Giải Trí - Phim",
+              "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/KVxYpeQPbe8/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/KVxYpeQPbe8/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-22-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-22-content",
+                      "name": "Preview Mặt trời không lặn | Tập 03",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-22-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=KVxYpeQPbe8"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-23",
+              "name": "Preview Tình Khúc Bản Gió | Tập 04",
+              "subtitle": "VTV Giải Trí - Phim",
+              "is_live": false,
+              "sport": "VTV Giải Trí - Phim",
+              "home_logo": "https://i.ytimg.com/vi/wmd3n6KhPEg/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/wmd3n6KhPEg/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-23-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-23-content",
+                      "name": "Preview Tình Khúc Bản Gió | Tập 04",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-23-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=wmd3n6KhPEg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-24",
               "name": "\"Hình phạt\" có một không hai của chàng sĩ quan trẻ Thanh sơn | Mặt Trời Không Lặn | Tập 01",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
@@ -876,15 +996,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-21-source",
+                  "id": "truyen-hinh-youtube-24-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-21-content",
+                      "id": "truyen-hinh-youtube-24-content",
                       "name": "\"Hình phạt\" có một không hai của chàng sĩ quan trẻ Thanh sơn | Mặt Trời Không Lặn | Tập 01",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-21-stream-0",
+                          "id": "truyen-hinh-youtube-24-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=x7N1nS9ZuP4"
@@ -897,7 +1017,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-22",
+              "id": "truyen-hinh-youtube-25",
               "name": "Bố mẹ càng yêu biển, con gái lại càng ghét biển | Mặt Trời Không Lặn | Tập 01",
               "subtitle": "VTV Giải Trí - Phim",
               "is_live": false,
@@ -916,138 +1036,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-22-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-22-content",
-                      "name": "Bố mẹ càng yêu biển, con gái lại càng ghét biển | Mặt Trời Không Lặn | Tập 01",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-22-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=tM_fXDuBMfs"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-23",
-              "name": "Ham muốn chế ngự biển của nữ đặc công không phải tự nhiên mà có | Mặt Trời Không Lặn | Tập 01",
-              "subtitle": "VTV Giải Trí - Phim",
-              "is_live": false,
-              "sport": "VTV Giải Trí - Phim",
-              "home_logo": "https://i.ytimg.com/vi/nxrmg5nz8ok/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/nxrmg5nz8ok/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-23-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-23-content",
-                      "name": "Ham muốn chế ngự biển của nữ đặc công không phải tự nhiên mà có | Mặt Trời Không Lặn | Tập 01",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-23-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=nxrmg5nz8ok"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-24",
-              "name": "Preview Mặt trời không lặn | Tập 02 | Tàu lạ xuất hiện, các chiến sĩ lập tức vào cuộc!",
-              "subtitle": "VTV Giải Trí - Phim",
-              "is_live": false,
-              "sport": "VTV Giải Trí - Phim",
-              "home_logo": "https://i.ytimg.com/vi/dYJbtSpSE7s/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/dYJbtSpSE7s/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-24-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-24-content",
-                      "name": "Preview Mặt trời không lặn | Tập 02 | Tàu lạ xuất hiện, các chiến sĩ lập tức vào cuộc!",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-24-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=dYJbtSpSE7s"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-25",
-              "name": "Trai anh hùng gái thuyền quyên | Căn Nhà Không Mái Che | Tập 29",
-              "subtitle": "VTV Giải Trí - Phim",
-              "is_live": false,
-              "sport": "VTV Giải Trí - Phim",
-              "home_logo": "https://i.ytimg.com/vi/jBwyipFcEa8/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/jBwyipFcEa8/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-25-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-25-content",
-                      "name": "Trai anh hùng gái thuyền quyên | Căn Nhà Không Mái Che | Tập 29",
+                      "name": "Bố mẹ càng yêu biển, con gái lại càng ghét biển | Mặt Trời Không Lặn | Tập 01",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-25-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=jBwyipFcEa8"
+                            "url": "https://www.youtube.com/watch?v=tM_fXDuBMfs"
                           }
                         }
                       ]
@@ -1066,14 +1066,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-26",
-              "name": "60 Giây Sáng - Ngày 18/12/2026 | HTV Tin tức",
+              "name": "PHƯỜNG BÌNH HƯNG HÒA RA MẮT MÔ HÌNH “THÔNG TIN TỪNG NGÕ - BÌNH YÊN TỪNG NHÀ”",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/oyswlE7Q4F0/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/zKifBcEJQzc/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/oyswlE7Q4F0/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/zKifBcEJQzc/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1089,13 +1089,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-26-content",
-                      "name": "60 Giây Sáng - Ngày 18/12/2026 | HTV Tin tức",
+                      "name": "PHƯỜNG BÌNH HƯNG HÒA RA MẮT MÔ HÌNH “THÔNG TIN TỪNG NGÕ - BÌNH YÊN TỪNG NHÀ”",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-26-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=oyswlE7Q4F0"
+                            "url": "https://www.youtube.com/watch?v=zKifBcEJQzc"
                           }
                         }
                       ]
@@ -1106,14 +1106,14 @@
             },
             {
               "id": "truyen-hinh-youtube-27",
-              "name": "🔴 TRỰC TIẾP: KỶ NIỆM 80 NĂM NGÀY TOÀN QUỐC KHÁNG CHIẾN (19/12/1946 – 19/12/2026)",
+              "name": "TP. Hồ Chí Minh hỗ trợ đóng bảo hiểm y tế cho người cao tuổi từ đủ 60 đến dưới 65 tuổi",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/30AVkh6ZQGc/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/NnJbC9MpeOw/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/30AVkh6ZQGc/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/NnJbC9MpeOw/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1129,13 +1129,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-27-content",
-                      "name": "🔴 TRỰC TIẾP: KỶ NIỆM 80 NĂM NGÀY TOÀN QUỐC KHÁNG CHIẾN (19/12/1946 – 19/12/2026)",
+                      "name": "TP. Hồ Chí Minh hỗ trợ đóng bảo hiểm y tế cho người cao tuổi từ đủ 60 đến dưới 65 tuổi",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-27-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=30AVkh6ZQGc"
+                            "url": "https://www.youtube.com/watch?v=NnJbC9MpeOw"
                           }
                         }
                       ]
@@ -1146,14 +1146,14 @@
             },
             {
               "id": "truyen-hinh-youtube-28",
-              "name": "Đảng bộ các cơ sở Y tế TP.HCM tổng kết năm 2026: Kết nạp 577 đảng viên mới | HTV Tin tức",
+              "name": "Chi hội Sài Gòn – Hội doanh nhân trẻ TP. HCM kiện toàn ban điều hành nhiệm kỳ mới | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/Xs-msQBZOnI/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/zJzSI_t5KWs/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/Xs-msQBZOnI/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/zJzSI_t5KWs/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1169,13 +1169,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-28-content",
-                      "name": "Đảng bộ các cơ sở Y tế TP.HCM tổng kết năm 2026: Kết nạp 577 đảng viên mới | HTV Tin tức",
+                      "name": "Chi hội Sài Gòn – Hội doanh nhân trẻ TP. HCM kiện toàn ban điều hành nhiệm kỳ mới | HTV TIN TỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=Xs-msQBZOnI"
+                            "url": "https://www.youtube.com/watch?v=zJzSI_t5KWs"
                           }
                         }
                       ]
@@ -1186,14 +1186,14 @@
             },
             {
               "id": "truyen-hinh-youtube-29",
-              "name": "Phó Chủ tịch HĐND Nguyễn Trường Nhật Phượng dự kỳ họp HĐND xã Bàu Bàng cuối năm | HTV Tin tức",
+              "name": "BẢN TIN THỜI SỰ HTV TRƯA 11G30 | 18/12/2026 | HTV NewZ | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/jDGm5flHJUs/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/-Na0nx861N0/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/jDGm5flHJUs/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/-Na0nx861N0/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1209,13 +1209,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-29-content",
-                      "name": "Phó Chủ tịch HĐND Nguyễn Trường Nhật Phượng dự kỳ họp HĐND xã Bàu Bàng cuối năm | HTV Tin tức",
+                      "name": "BẢN TIN THỜI SỰ HTV TRƯA 11G30 | 18/12/2026 | HTV NewZ | HTV TIN TỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=jDGm5flHJUs"
+                            "url": "https://www.youtube.com/watch?v=-Na0nx861N0"
                           }
                         }
                       ]
@@ -1226,14 +1226,14 @@
             },
             {
               "id": "truyen-hinh-youtube-30",
-              "name": "TP.HCM sơ kết chương trình người cao tuổi, phát triển kinh tế bạc | HTV Tin tức",
+              "name": "TIN TỨC NỔI BẬT NGÀY 18/12/2026 CÓ GÌ?",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/vtmokCWajSQ/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/yzYFVtxi54I/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/vtmokCWajSQ/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/yzYFVtxi54I/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1249,13 +1249,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-30-content",
-                      "name": "TP.HCM sơ kết chương trình người cao tuổi, phát triển kinh tế bạc | HTV Tin tức",
+                      "name": "TIN TỨC NỔI BẬT NGÀY 18/12/2026 CÓ GÌ?",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=vtmokCWajSQ"
+                            "url": "https://www.youtube.com/watch?v=yzYFVtxi54I"
                           }
                         }
                       ]
@@ -1274,6 +1274,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-31",
+              "name": "Mazda CX-5 thế hệ mới có đáng để chờ đợi?",
+              "subtitle": "HTV - Giải trí",
+              "is_live": false,
+              "sport": "HTV - Giải trí",
+              "home_logo": "https://i.ytimg.com/vi/LcChy5eXp58/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/LcChy5eXp58/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-31-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-31-content",
+                      "name": "Mazda CX-5 thế hệ mới có đáng để chờ đợi?",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-31-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=LcChy5eXp58"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-32",
+              "name": "Cùng một thiết kế, Mazda CX-5 khác nhau thế nào giữa các bản?",
+              "subtitle": "HTV - Giải trí",
+              "is_live": false,
+              "sport": "HTV - Giải trí",
+              "home_logo": "https://i.ytimg.com/vi/zfL6SDl4CVg/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/zfL6SDl4CVg/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-32-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-32-content",
+                      "name": "Cùng một thiết kế, Mazda CX-5 khác nhau thế nào giữa các bản?",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-32-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=zfL6SDl4CVg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-33",
               "name": "Bản Lĩnh Đối Mặt | Con cần người đồng hành, không phải người quyết định thay mình",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1292,15 +1372,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-31-source",
+                  "id": "truyen-hinh-youtube-33-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-31-content",
+                      "id": "truyen-hinh-youtube-33-content",
                       "name": "Bản Lĩnh Đối Mặt | Con cần người đồng hành, không phải người quyết định thay mình",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-31-stream-0",
+                          "id": "truyen-hinh-youtube-33-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=XEhEZWrdvzc"
@@ -1313,7 +1393,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-32",
+              "id": "truyen-hinh-youtube-34",
               "name": "Hẹn Hò Với Chính Mình | Giữa thời đại công nghiệp, vẫn chọn giữ nghề bằng đôi ta",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1332,15 +1412,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-32-source",
+                  "id": "truyen-hinh-youtube-34-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-32-content",
+                      "id": "truyen-hinh-youtube-34-content",
                       "name": "Hẹn Hò Với Chính Mình | Giữa thời đại công nghiệp, vẫn chọn giữ nghề bằng đôi ta",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-32-stream-0",
+                          "id": "truyen-hinh-youtube-34-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=qSypLRI-ts8"
@@ -1353,7 +1433,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-33",
+              "id": "truyen-hinh-youtube-35",
               "name": "Giải Mã Gen Alpha | Tập 3 (17/12/2026)",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1372,98 +1452,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-33-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-33-content",
-                      "name": "Giải Mã Gen Alpha | Tập 3 (17/12/2026)",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-33-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=O71GYuRfR9U"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-34",
-              "name": "Ảo Thuật Sắc Đẹp 4 | Tập 2 (17/12/2026)",
-              "subtitle": "HTV - Giải trí",
-              "is_live": false,
-              "sport": "HTV - Giải trí",
-              "home_logo": "https://i.ytimg.com/vi/XDhUcCRXmjg/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/XDhUcCRXmjg/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-34-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-34-content",
-                      "name": "Ảo Thuật Sắc Đẹp 4 | Tập 2 (17/12/2026)",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-34-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=XDhUcCRXmjg"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-35",
-              "name": "Ai Đúng Ai Sai 2| Tập 13 (17/12/2026)",
-              "subtitle": "HTV - Giải trí",
-              "is_live": false,
-              "sport": "HTV - Giải trí",
-              "home_logo": "https://i.ytimg.com/vi/6Lk7R2DfF3Q/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/6Lk7R2DfF3Q/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-35-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-35-content",
-                      "name": "Ai Đúng Ai Sai 2| Tập 13 (17/12/2026)",
+                      "name": "Giải Mã Gen Alpha | Tập 3 (17/12/2026)",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-35-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=6Lk7R2DfF3Q"
+                            "url": "https://www.youtube.com/watch?v=O71GYuRfR9U"
                           }
                         }
                       ]
@@ -1482,6 +1482,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-36",
+              "name": "Trailer | Khởi Đầu Mới - Tập 51: Diễn viên Phương Hằng",
+              "subtitle": "THVL - Giải trí",
+              "is_live": false,
+              "sport": "THVL - Giải trí",
+              "home_logo": "https://i.ytimg.com/vi/uS5SYCJAVjk/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/uS5SYCJAVjk/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-36-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-36-content",
+                      "name": "Trailer | Khởi Đầu Mới - Tập 51: Diễn viên Phương Hằng",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-36-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=uS5SYCJAVjk"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-37",
+              "name": "Chàng trai HÁT NHẢY CỰC SUNG khiến Minh Vy liên tưởng ngay đến “Anh Ba Ngọc Sơn hồi xưa..” | THVL",
+              "subtitle": "THVL - Giải trí",
+              "is_live": false,
+              "sport": "THVL - Giải trí",
+              "home_logo": "https://i.ytimg.com/vi/9Jwp2cX3rMg/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/9Jwp2cX3rMg/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-37-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-37-content",
+                      "name": "Chàng trai HÁT NHẢY CỰC SUNG khiến Minh Vy liên tưởng ngay đến “Anh Ba Ngọc Sơn hồi xưa..” | THVL",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-37-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=9Jwp2cX3rMg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-38",
               "name": "Trailer | Ẩn Số Tỏa Sáng - Tập 14",
               "subtitle": "THVL - Giải trí",
               "is_live": false,
@@ -1500,15 +1580,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-36-source",
+                  "id": "truyen-hinh-youtube-38-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-36-content",
+                      "id": "truyen-hinh-youtube-38-content",
                       "name": "Trailer | Ẩn Số Tỏa Sáng - Tập 14",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-36-stream-0",
+                          "id": "truyen-hinh-youtube-38-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=yy2WeSXUZnk"
@@ -1521,7 +1601,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-37",
+              "id": "truyen-hinh-youtube-39",
               "name": "Chàng trai miền cao không chỉ hát mà còn sở hữu số tài lẻ không thể đếm hết!",
               "subtitle": "THVL - Giải trí",
               "is_live": false,
@@ -1540,15 +1620,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-37-source",
+                  "id": "truyen-hinh-youtube-39-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-37-content",
+                      "id": "truyen-hinh-youtube-39-content",
                       "name": "Chàng trai miền cao không chỉ hát mà còn sở hữu số tài lẻ không thể đếm hết!",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-37-stream-0",
+                          "id": "truyen-hinh-youtube-39-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=jtJdTRKUqYM"
@@ -1561,7 +1641,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-38",
+              "id": "truyen-hinh-youtube-40",
               "name": "ẨN SỐ TỎA SÁNG - Tập 13 FULL: Những \"con tướng\" CỰC PHẨM CHÂM NGÒI cuộc chiến giữa các ĐỘI TRƯỞNG",
               "subtitle": "THVL - Giải trí",
               "is_live": false,
@@ -1580,98 +1660,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-38-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-38-content",
-                      "name": "ẨN SỐ TỎA SÁNG - Tập 13 FULL: Những \"con tướng\" CỰC PHẨM CHÂM NGÒI cuộc chiến giữa các ĐỘI TRƯỞNG",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-38-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=bj3Z5W7vikA"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-39",
-              "name": "Cô gái phô diễn KỸ THUẬT BOLERO \"ĐỈNH CAO\" khiến giám khảo RÙNG MÌNH VÌ QUÁ HAY | THVL",
-              "subtitle": "THVL - Giải trí",
-              "is_live": false,
-              "sport": "THVL - Giải trí",
-              "home_logo": "https://i.ytimg.com/vi/2XGu395diBk/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/2XGu395diBk/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-39-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-39-content",
-                      "name": "Cô gái phô diễn KỸ THUẬT BOLERO \"ĐỈNH CAO\" khiến giám khảo RÙNG MÌNH VÌ QUÁ HAY | THVL",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-39-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=2XGu395diBk"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-40",
-              "name": "CHUNG KẾT KỊCH TÍNH đến NGHẸT THỞ - các giọng ca tung hết SỞ TRƯỜNG rượt đuổi so kè TỪNG ĐIỂM | THVL",
-              "subtitle": "THVL - Giải trí",
-              "is_live": false,
-              "sport": "THVL - Giải trí",
-              "home_logo": "https://i.ytimg.com/vi/tUCy9ajjfsA/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/tUCy9ajjfsA/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-40-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-40-content",
-                      "name": "CHUNG KẾT KỊCH TÍNH đến NGHẸT THỞ - các giọng ca tung hết SỞ TRƯỜNG rượt đuổi so kè TỪNG ĐIỂM | THVL",
+                      "name": "ẨN SỐ TỎA SÁNG - Tập 13 FULL: Những \"con tướng\" CỰC PHẨM CHÂM NGÒI cuộc chiến giữa các ĐỘI TRƯỞNG",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-40-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=tUCy9ajjfsA"
+                            "url": "https://www.youtube.com/watch?v=bj3Z5W7vikA"
                           }
                         }
                       ]
@@ -1690,6 +1690,126 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-41",
+              "name": "Có người tủm tỉm cười hoài, trong tim thấp thoáng bóng ai dịu dàng | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/5nWvTEsozoM/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/5nWvTEsozoM/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-41-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-41-content",
+                      "name": "Có người tủm tỉm cười hoài, trong tim thấp thoáng bóng ai dịu dàng | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-41-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=5nWvTEsozoM"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-42",
+              "name": "TÌNH NGHÈO ĐƠM HOA | Phim Truyện Việt Nam Hay Mới Nhất 2026 | Phim Lê Phương | Phim THVL",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/hReEJzJ-3eA/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/hReEJzJ-3eA/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-42-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-42-content",
+                      "name": "TÌNH NGHÈO ĐƠM HOA | Phim Truyện Việt Nam Hay Mới Nhất 2026 | Phim Lê Phương | Phim THVL",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=hReEJzJ-3eA"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-43",
+              "name": "Một khi Nga đã chấm chàng, chị hai đừng có chen ngang... mối này! | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/x-dy4V8L4dE/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/x-dy4V8L4dE/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-43-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-43-content",
+                      "name": "Một khi Nga đã chấm chàng, chị hai đừng có chen ngang... mối này! | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=x-dy4V8L4dE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-44",
               "name": "Sợi dây mẫu tử thiêng liêng, vừa gặp đã thấy thân quen lạ kỳ! | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1708,15 +1828,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-41-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-41-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "Sợi dây mẫu tử thiêng liêng, vừa gặp đã thấy thân quen lạ kỳ! | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-41-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=3uwjZSDT4B0"
@@ -1729,7 +1849,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-42",
+              "id": "truyen-hinh-youtube-45",
               "name": "NỖI ĐAU KÝ ỨC Tập 28 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1748,138 +1868,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-42-content",
-                      "name": "NỖI ĐAU KÝ ỨC Tập 28 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-42-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=SqMKI_UrC-A"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-43",
-              "name": "NỖI ĐAU KÝ ỨC - Tập 28[2]: Ông Tùng hoang mang khi nhận ra Phong chẳng có nét nào giống mình",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/RsIsEljQDBM/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/RsIsEljQDBM/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-43-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-43-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 28[2]: Ông Tùng hoang mang khi nhận ra Phong chẳng có nét nào giống mình",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-43-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=RsIsEljQDBM"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-44",
-              "name": "NỖI ĐAU KÝ ỨC - Tập 28[1]: Ngọc Diệp và bà Hiền vừa gặp đã quyến luyến như người thân lâu ngày",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/dl0Om9zSKTk/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/dl0Om9zSKTk/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-44-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-44-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 28[1]: Ngọc Diệp và bà Hiền vừa gặp đã quyến luyến như người thân lâu ngày",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-44-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=dl0Om9zSKTk"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-45",
-              "name": "Xoay vần hai tiếng nhân duyên, nửa vòng trái đất, mẹ Hiền gặp con | NỖI ĐAU KÝ ỨC",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/Awq349CffhQ/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/Awq349CffhQ/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-45-content",
-                      "name": "Xoay vần hai tiếng nhân duyên, nửa vòng trái đất, mẹ Hiền gặp con | NỖI ĐAU KÝ ỨC",
+                      "name": "NỖI ĐAU KÝ ỨC Tập 28 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=Awq349CffhQ"
+                            "url": "https://www.youtube.com/watch?v=SqMKI_UrC-A"
                           }
                         }
                       ]
