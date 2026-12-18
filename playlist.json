@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-18T15:31:18+00:00",
+  "generated_at": "2026-12-18T21:22:04+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-18T15:31:18+00:00",
+      "generated_at": "2026-12-18T21:22:04+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,6 +19,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
+              "name": "Miền Bắc đón đợt rét đậm, rét hại trên diện rộng | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/Ya4N-g6WPxE/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/Ya4N-g6WPxE/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-1-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-1-content",
+                      "name": "Miền Bắc đón đợt rét đậm, rét hại trên diện rộng | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=Ya4N-g6WPxE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-2",
               "name": "Luật cầu lông mới đặt ra thách thức gì cho các tay vợt Việt Nam? | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -37,15 +77,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-1-source",
+                  "id": "truyen-hinh-youtube-2-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-1-content",
+                      "id": "truyen-hinh-youtube-2-content",
                       "name": "Luật cầu lông mới đặt ra thách thức gì cho các tay vợt Việt Nam? | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "id": "truyen-hinh-youtube-2-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=gblKwO7b37Y"
@@ -58,7 +98,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-2",
+              "id": "truyen-hinh-youtube-3",
               "name": "Điểm chạm chính sách: Chủ động thực hiện nghĩa vụ thuế, tránh tạm hoãn xuất cảnh | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -77,15 +117,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-2-source",
+                  "id": "truyen-hinh-youtube-3-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-2-content",
+                      "id": "truyen-hinh-youtube-3-content",
                       "name": "Điểm chạm chính sách: Chủ động thực hiện nghĩa vụ thuế, tránh tạm hoãn xuất cảnh | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=ebolVEHcMy0"
@@ -98,7 +138,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-3",
+              "id": "truyen-hinh-youtube-4",
               "name": "Phản hồi sau ngày đầu Hà Nội kiểm tra chung đề cuối kỳ I: Đề thi vừa sức, có tính phân hóa | Cụm tin",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -117,15 +157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-3-source",
+                  "id": "truyen-hinh-youtube-4-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-3-content",
+                      "id": "truyen-hinh-youtube-4-content",
                       "name": "Phản hồi sau ngày đầu Hà Nội kiểm tra chung đề cuối kỳ I: Đề thi vừa sức, có tính phân hóa | Cụm tin",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-3-stream-0",
+                          "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=4-u1U-xaFac"
@@ -138,7 +178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-4",
+              "id": "truyen-hinh-youtube-5",
               "name": "A.I khiến sinh viên công nghệ thông tin mới ra trường khó tìm việc | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -157,15 +197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-4-source",
+                  "id": "truyen-hinh-youtube-5-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-4-content",
+                      "id": "truyen-hinh-youtube-5-content",
                       "name": "A.I khiến sinh viên công nghệ thông tin mới ra trường khó tìm việc | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-4-stream-0",
+                          "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=SMD2ORcWd1E"
@@ -178,7 +218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-5",
+              "id": "truyen-hinh-youtube-6",
               "name": "Đề nghị án chung thân cho 5 bị cáo trong vụ Bất động sản Nhật Nam | Cụm tin | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -197,58 +237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-5-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-5-content",
-                      "name": "Đề nghị án chung thân cho 5 bị cáo trong vụ Bất động sản Nhật Nam | Cụm tin | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-5-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=xt8RKr4BzJM"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-6",
-              "name": "Nhiều khí tài của công nghệ quốc phòng Việt Nam lần đầu tiên được ra mắt công chúng | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/brU8T2HkjpI/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/brU8T2HkjpI/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-6-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "Nhiều khí tài của công nghệ quốc phòng Việt Nam lần đầu tiên được ra mắt công chúng | VTV24",
+                      "name": "Đề nghị án chung thân cho 5 bị cáo trong vụ Bất động sản Nhật Nam | Cụm tin | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=brU8T2HkjpI"
+                            "url": "https://www.youtube.com/watch?v=xt8RKr4BzJM"
                           }
                         }
                       ]
@@ -475,14 +475,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-12",
-              "name": "Công nghệ 3D trong điều trị xương khớp| VTV4",
+              "name": "Truy điệu và an táng 237 hài cốt liệt sĩ tại An Giang | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/ZfoA9k_E0m8/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/xw7SRKOf6Go/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/ZfoA9k_E0m8/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/xw7SRKOf6Go/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -498,13 +498,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-12-content",
-                      "name": "Công nghệ 3D trong điều trị xương khớp| VTV4",
+                      "name": "Truy điệu và an táng 237 hài cốt liệt sĩ tại An Giang | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-12-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ZfoA9k_E0m8"
+                            "url": "https://www.youtube.com/watch?v=xw7SRKOf6Go"
                           }
                         }
                       ]
@@ -515,14 +515,14 @@
             },
             {
               "id": "truyen-hinh-youtube-13",
-              "name": "Đà Nẵng thu hút đầu tư trọng điểm | VTV4",
+              "name": "Kỷ niệm Ngày thành lập Quân đội Nhân dân Việt Nam tại Cộng hòa Séc | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/9Rx-4WTPM54/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/VLEbhuF-xto/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/9Rx-4WTPM54/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/VLEbhuF-xto/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -538,13 +538,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-13-content",
-                      "name": "Đà Nẵng thu hút đầu tư trọng điểm | VTV4",
+                      "name": "Kỷ niệm Ngày thành lập Quân đội Nhân dân Việt Nam tại Cộng hòa Séc | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-13-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=9Rx-4WTPM54"
+                            "url": "https://www.youtube.com/watch?v=VLEbhuF-xto"
                           }
                         }
                       ]
@@ -555,14 +555,14 @@
             },
             {
               "id": "truyen-hinh-youtube-14",
-              "name": "Việt Nam đặt mục tiêu vào nhóm 40 quốc gia hàng đầu du lịch | VTV4",
+              "name": "Nghị quyết 23 mở thêm những cánh cửa kết nối trí thức kiều bào | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/IKadVUtIHAM/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/cipOdNAuJI4/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/IKadVUtIHAM/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/cipOdNAuJI4/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -578,13 +578,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-14-content",
-                      "name": "Việt Nam đặt mục tiêu vào nhóm 40 quốc gia hàng đầu du lịch | VTV4",
+                      "name": "Nghị quyết 23 mở thêm những cánh cửa kết nối trí thức kiều bào | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-14-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=IKadVUtIHAM"
+                            "url": "https://www.youtube.com/watch?v=cipOdNAuJI4"
                           }
                         }
                       ]
@@ -595,14 +595,14 @@
             },
             {
               "id": "truyen-hinh-youtube-15",
-              "name": "Doanh nghiệp kiến nghị Luật chống thanh toán chậm | VTV4",
+              "name": "Xây dựng Đảng bộ Chính phủ trong sạch, vững mạnh toàn diện | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/63lY_DKhXP0/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/YD6hlcxc558/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/63lY_DKhXP0/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/YD6hlcxc558/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -618,13 +618,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-15-content",
-                      "name": "Doanh nghiệp kiến nghị Luật chống thanh toán chậm | VTV4",
+                      "name": "Xây dựng Đảng bộ Chính phủ trong sạch, vững mạnh toàn diện | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-15-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=63lY_DKhXP0"
+                            "url": "https://www.youtube.com/watch?v=YD6hlcxc558"
                           }
                         }
                       ]
@@ -635,14 +635,14 @@
             },
             {
               "id": "truyen-hinh-youtube-16",
-              "name": "Việt Nam và Nga thúc đẩy thu hút khách du lịch | VTV4",
+              "name": "Hào khí 1946 và ý chí tự lực, tự cường | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/uQd25JgQBmc/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/vS6jl-Pgqpk/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/uQd25JgQBmc/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/vS6jl-Pgqpk/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -658,13 +658,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-16-content",
-                      "name": "Việt Nam và Nga thúc đẩy thu hút khách du lịch | VTV4",
+                      "name": "Hào khí 1946 và ý chí tự lực, tự cường | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-16-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=uQd25JgQBmc"
+                            "url": "https://www.youtube.com/watch?v=vS6jl-Pgqpk"
                           }
                         }
                       ]
@@ -1099,6 +1099,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
+              "name": "🔴 TRỰC TIẾP: KỶ NIỆM 80 NĂM NGÀY TOÀN QUỐC KHÁNG CHIẾN (19/12/1946 – 19/12/2026)",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/30AVkh6ZQGc/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/30AVkh6ZQGc/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-27-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-27-content",
+                      "name": "🔴 TRỰC TIẾP: KỶ NIỆM 80 NĂM NGÀY TOÀN QUỐC KHÁNG CHIẾN (19/12/1946 – 19/12/2026)",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=30AVkh6ZQGc"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-28",
               "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 18/12/2026 | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1117,15 +1157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-27-source",
+                  "id": "truyen-hinh-youtube-28-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-27-content",
+                      "id": "truyen-hinh-youtube-28-content",
                       "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 18/12/2026 | HTV TIN TỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=tXJETGNfjbs"
@@ -1138,7 +1178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-28",
+              "id": "truyen-hinh-youtube-29",
               "name": "ĐẢNG VIÊN LÀ HỌC SINH, SINH VIÊN THẲNG THẮN TRAO ĐỔI, ĐỀ XUẤT GIẢI PHÁP ỨNG DỤNG A.I.",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1157,15 +1197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-28-source",
+                  "id": "truyen-hinh-youtube-29-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-28-content",
+                      "id": "truyen-hinh-youtube-29-content",
                       "name": "ĐẢNG VIÊN LÀ HỌC SINH, SINH VIÊN THẲNG THẮN TRAO ĐỔI, ĐỀ XUẤT GIẢI PHÁP ỨNG DỤNG A.I.",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=YhJzte3NHnA"
@@ -1178,7 +1218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-29",
+              "id": "truyen-hinh-youtube-30",
               "name": "CHUNG TAY BẢO VỆ 5 LOÀI LINH TRƯỞNG QUÝ HIẾM TRƯỚC NGUY CƠ TUYỆT CHỦNG",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1197,15 +1237,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-29-source",
+                  "id": "truyen-hinh-youtube-30-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-29-content",
+                      "id": "truyen-hinh-youtube-30-content",
                       "name": "CHUNG TAY BẢO VỆ 5 LOÀI LINH TRƯỞNG QUÝ HIẾM TRƯỚC NGUY CƠ TUYỆT CHỦNG",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-29-stream-0",
+                          "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=jtLOxcugtZE"
@@ -1218,7 +1258,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-30",
+              "id": "truyen-hinh-youtube-31",
               "name": "LÁ DỨA BỎ ĐI THÀNH SỢI DỆT KHÁNG KHUẨN, GIẢM 60% ĐỐT VƯỜN",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1237,58 +1277,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-30-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-30-content",
-                      "name": "LÁ DỨA BỎ ĐI THÀNH SỢI DỆT KHÁNG KHUẨN, GIẢM 60% ĐỐT VƯỜN",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-30-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ZVI8755ksVY"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-31",
-              "name": "LẦN ĐẦU GẶP GỠ ĐÃ TRƯỢT CHÂN CHỞ NÀNG \"BAY\" THẲNG XUỐNG SÔNG",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/5ltQdd1z5hM/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/5ltQdd1z5hM/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-31-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-31-content",
-                      "name": "LẦN ĐẦU GẶP GỠ ĐÃ TRƯỢT CHÂN CHỞ NÀNG \"BAY\" THẲNG XUỐNG SÔNG",
+                      "name": "LÁ DỨA BỎ ĐI THÀNH SỢI DỆT KHÁNG KHUẨN, GIẢM 60% ĐỐT VƯỜN",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-31-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=5ltQdd1z5hM"
+                            "url": "https://www.youtube.com/watch?v=ZVI8755ksVY"
                           }
                         }
                       ]
@@ -1723,6 +1723,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-42",
+              "name": "NỖI ĐAU KÝ ỨC Tập 29 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/9UmPQkSZ_PQ/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/9UmPQkSZ_PQ/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-42-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-42-content",
+                      "name": "NỖI ĐAU KÝ ỨC Tập 29 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=9UmPQkSZ_PQ"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-43",
               "name": "NỖI ĐAU KÝ ỨC - Tập 29[2]: Thấy Phong ân cần với Ngọc Diệp, Thiên Nga vừa tức giận vừa bất an",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,15 +1781,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
+                  "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-42-content",
+                      "id": "truyen-hinh-youtube-43-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 29[2]: Thấy Phong ân cần với Ngọc Diệp, Thiên Nga vừa tức giận vừa bất an",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=IqvxZiQPto4"
@@ -1762,7 +1802,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-43",
+              "id": "truyen-hinh-youtube-44",
               "name": "NỖI ĐAU KÝ ỨC - Tập 29[1]: Đang vui chơi cùng Mẫn, Nga tá hỏa khi bất ngờ nhìn thấy Phong",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1781,15 +1821,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-43-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-43-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 29[1]: Đang vui chơi cùng Mẫn, Nga tá hỏa khi bất ngờ nhìn thấy Phong",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=hMaxJXyFedY"
@@ -1802,7 +1842,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-44",
+              "id": "truyen-hinh-youtube-45",
               "name": "Thấy crush chở chị hai về tận nhà, Thiên Nga ghen đỏ mắt! | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1821,15 +1861,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-44-source",
+                  "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-44-content",
+                      "id": "truyen-hinh-youtube-45-content",
                       "name": "Thấy crush chở chị hai về tận nhà, Thiên Nga ghen đỏ mắt! | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-44-stream-0",
+                          "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=KCxwzb8xnMw"
@@ -1842,7 +1882,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-45",
+              "id": "truyen-hinh-youtube-46",
               "name": "NỖI ĐAU KÝ ỨC - Tập 28[3]: Bà Châu lúng túng né tránh ánh mắt của ông Đăng khi bất ngờ chạm mặt",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1861,58 +1901,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-45-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-45-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 28[3]: Bà Châu lúng túng né tránh ánh mắt của ông Đăng khi bất ngờ chạm mặt",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-45-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=PdC5_NMjJlY"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-46",
-              "name": "NGƯỜI DƯNG TRONG NHÀ - Tập 4: Dâu tất tả KIẾM VIỆC, mộng chè thảnh thơi KIẾM CHUYỆN | Phim Ngắn 2026",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/k7X0Vm68rpM/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/k7X0Vm68rpM/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-46-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-46-content",
-                      "name": "NGƯỜI DƯNG TRONG NHÀ - Tập 4: Dâu tất tả KIẾM VIỆC, mộng chè thảnh thơi KIẾM CHUYỆN | Phim Ngắn 2026",
+                      "name": "NỖI ĐAU KÝ ỨC - Tập 28[3]: Bà Châu lúng túng né tránh ánh mắt của ông Đăng khi bất ngờ chạm mặt",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-46-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=k7X0Vm68rpM"
+                            "url": "https://www.youtube.com/watch?v=PdC5_NMjJlY"
                           }
                         }
                       ]
