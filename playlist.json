@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-20T14:55:41+00:00",
+  "generated_at": "2026-12-20T18:57:45+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-20T14:55:41+00:00",
+      "generated_at": "2026-12-20T18:57:45+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,6 +19,126 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
+              "name": "Cuba cảnh báo đáp trả nếu bị tấn công | Cụm tin Quốc tế | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/ickl9GIw7Ps/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/ickl9GIw7Ps/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-1-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-1-content",
+                      "name": "Cuba cảnh báo đáp trả nếu bị tấn công | Cụm tin Quốc tế | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=ickl9GIw7Ps"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-2",
+              "name": "Thật - Giả, Kiểm chứng: Cảnh giác hàng giả, hàng nhái trên thị trường | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/6NVbnaH19FE/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/6NVbnaH19FE/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-2-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-2-content",
+                      "name": "Thật - Giả, Kiểm chứng: Cảnh giác hàng giả, hàng nhái trên thị trường | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=6NVbnaH19FE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-3",
+              "name": "Đất nước phát triển, người có công càng phải được chăm lo tốt hơn | Cụm tin | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/YlbuhQuC0mo/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/YlbuhQuC0mo/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-3-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-3-content",
+                      "name": "Đất nước phát triển, người có công càng phải được chăm lo tốt hơn | Cụm tin | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-3-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=YlbuhQuC0mo"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-4",
               "name": "TSTC tối 20/12: Tổ chức Hợp tác Trí tuệ Nhân tạo Thế giới (WAICO) chính thức đi vào hoạt động |VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -37,15 +157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-1-source",
+                  "id": "truyen-hinh-youtube-4-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-1-content",
+                      "id": "truyen-hinh-youtube-4-content",
                       "name": "TSTC tối 20/12: Tổ chức Hợp tác Trí tuệ Nhân tạo Thế giới (WAICO) chính thức đi vào hoạt động |VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=FfC19u6PkM0"
@@ -58,7 +178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-2",
+              "id": "truyen-hinh-youtube-5",
               "name": "Cảnh báo lừa đảo đặt phòng lưu trú mùa du lịch | Cụm tin | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -77,15 +197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-2-source",
+                  "id": "truyen-hinh-youtube-5-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-2-content",
+                      "id": "truyen-hinh-youtube-5-content",
                       "name": "Cảnh báo lừa đảo đặt phòng lưu trú mùa du lịch | Cụm tin | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=0gaP_K23rCw"
@@ -98,7 +218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-3",
+              "id": "truyen-hinh-youtube-6",
               "name": "Cuộc chạy đua bảo mật “thời A.I” | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -117,138 +237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-3-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-3-content",
-                      "name": "Cuộc chạy đua bảo mật “thời A.I” | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-3-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=DTXwn0br1XU"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-4",
-              "name": "Điểm tuần: 90 phút và 7 ngày | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/0RmZsO5urLE/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/0RmZsO5urLE/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-4-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-4-content",
-                      "name": "Điểm tuần: 90 phút và 7 ngày | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-4-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=0RmZsO5urLE"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-5",
-              "name": "Tọa đàm 500 ngày đêm - Không để lỡ hẹn  | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/gzW7Iqw3jjc/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/gzW7Iqw3jjc/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-5-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-5-content",
-                      "name": "Tọa đàm 500 ngày đêm - Không để lỡ hẹn  | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-5-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=gzW7Iqw3jjc"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-6",
-              "name": "A.I THỰC CHIẾN 2026: Đọc thần tốc - Đội thi nào sẽ bứt phá giành vị trí dẫn đầu? | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/erduEWVxZP4/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/erduEWVxZP4/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-6-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "A.I THỰC CHIẾN 2026: Đọc thần tốc - Đội thi nào sẽ bứt phá giành vị trí dẫn đầu? | VTV24",
+                      "name": "Cuộc chạy đua bảo mật “thời A.I” | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=erduEWVxZP4"
+                            "url": "https://www.youtube.com/watch?v=DTXwn0br1XU"
                           }
                         }
                       ]
@@ -475,14 +475,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-12",
-              "name": "Khát vọng phát triển đất nước trước những luận điệu phủ định| VTV4",
+              "name": "Rộn ràng không khí Giáng sinh tại Hà Nội| VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/EDEROJmK2c4/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/TIWOnkgO5HQ/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/EDEROJmK2c4/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/TIWOnkgO5HQ/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -498,13 +498,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-12-content",
-                      "name": "Khát vọng phát triển đất nước trước những luận điệu phủ định| VTV4",
+                      "name": "Rộn ràng không khí Giáng sinh tại Hà Nội| VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-12-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=EDEROJmK2c4"
+                            "url": "https://www.youtube.com/watch?v=TIWOnkgO5HQ"
                           }
                         }
                       ]
@@ -515,14 +515,14 @@
             },
             {
               "id": "truyen-hinh-youtube-13",
-              "name": "Định danh số và những suy diễn về VNeID | VTV4",
+              "name": "Sự đồng lòng của nhân dân trong Chiến dịch 500 ngày đêm | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/Qv6D8T1CH7Q/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/2oJ8cABXByA/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/Qv6D8T1CH7Q/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/2oJ8cABXByA/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -538,13 +538,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-13-content",
-                      "name": "Định danh số và những suy diễn về VNeID | VTV4",
+                      "name": "Sự đồng lòng của nhân dân trong Chiến dịch 500 ngày đêm | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-13-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=Qv6D8T1CH7Q"
+                            "url": "https://www.youtube.com/watch?v=2oJ8cABXByA"
                           }
                         }
                       ]
@@ -555,14 +555,14 @@
             },
             {
               "id": "truyen-hinh-youtube-14",
-              "name": "TP. HCM - TRUNG TÂM KHỞI NGHIỆP SÁNG TẠO | VTV4",
+              "name": "Nhận diện chiêu \"khoét sâu\" khó khăn để phủ nhận cả nền kinh tế | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/yWSNfATeuqw/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/y0RW4Tx3o4Q/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/yWSNfATeuqw/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/y0RW4Tx3o4Q/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -578,13 +578,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-14-content",
-                      "name": "TP. HCM - TRUNG TÂM KHỞI NGHIỆP SÁNG TẠO | VTV4",
+                      "name": "Nhận diện chiêu \"khoét sâu\" khó khăn để phủ nhận cả nền kinh tế | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-14-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=yWSNfATeuqw"
+                            "url": "https://www.youtube.com/watch?v=y0RW4Tx3o4Q"
                           }
                         }
                       ]
@@ -595,14 +595,14 @@
             },
             {
               "id": "truyen-hinh-youtube-15",
-              "name": "Điện Biên - vùng đất đi vào lịch sử| VTV4",
+              "name": "Lấy gì để củng cố niềm tin trước thông tin trái chiều? | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/SJ_pZEZl9d4/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/Rt4jZef1pQM/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/SJ_pZEZl9d4/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/Rt4jZef1pQM/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -618,13 +618,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-15-content",
-                      "name": "Điện Biên - vùng đất đi vào lịch sử| VTV4",
+                      "name": "Lấy gì để củng cố niềm tin trước thông tin trái chiều? | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-15-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=SJ_pZEZl9d4"
+                            "url": "https://www.youtube.com/watch?v=Rt4jZef1pQM"
                           }
                         }
                       ]
@@ -635,14 +635,14 @@
             },
             {
               "id": "truyen-hinh-youtube-16",
-              "name": "Sức hút kỳ lạ của những món đồ công nghệ từ thập niên 2000 tưởng như đã lỗi thời | VTV4",
+              "name": "Hoài nghi tăng trưởng hai con số: 4 yếu tố bị bỏ qua | VTV4",
               "subtitle": "VTV4",
               "is_live": false,
               "sport": "VTV4",
-              "home_logo": "https://i.ytimg.com/vi/F-goH6qyi3M/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/SbQolYgXuPM/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/F-goH6qyi3M/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/SbQolYgXuPM/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -658,13 +658,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-16-content",
-                      "name": "Sức hút kỳ lạ của những món đồ công nghệ từ thập niên 2000 tưởng như đã lỗi thời | VTV4",
+                      "name": "Hoài nghi tăng trưởng hai con số: 4 yếu tố bị bỏ qua | VTV4",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-16-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=F-goH6qyi3M"
+                            "url": "https://www.youtube.com/watch?v=SbQolYgXuPM"
                           }
                         }
                       ]
@@ -1307,6 +1307,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-32",
+              "name": "2 Ngày 1 Đêm 5 | BEST MOMENT 3 (Tập 17) (20/12/2026)",
+              "subtitle": "HTV - Giải trí",
+              "is_live": false,
+              "sport": "HTV - Giải trí",
+              "home_logo": "https://i.ytimg.com/vi/LHZm1f3V4Gc/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/LHZm1f3V4Gc/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-32-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-32-content",
+                      "name": "2 Ngày 1 Đêm 5 | BEST MOMENT 3 (Tập 17) (20/12/2026)",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-32-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=LHZm1f3V4Gc"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-33",
               "name": "Bản Lĩnh Đối Mặt | Tập 61 (20/12/2026)",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1325,15 +1365,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-32-source",
+                  "id": "truyen-hinh-youtube-33-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-32-content",
+                      "id": "truyen-hinh-youtube-33-content",
                       "name": "Bản Lĩnh Đối Mặt | Tập 61 (20/12/2026)",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-32-stream-0",
+                          "id": "truyen-hinh-youtube-33-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=LVuV_tCY0UM"
@@ -1346,7 +1386,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-33",
+              "id": "truyen-hinh-youtube-34",
               "name": "Dây Tơ Hồng | Tập 21 (20/12/2026)",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1365,15 +1405,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-33-source",
+                  "id": "truyen-hinh-youtube-34-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-33-content",
+                      "id": "truyen-hinh-youtube-34-content",
                       "name": "Dây Tơ Hồng | Tập 21 (20/12/2026)",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-33-stream-0",
+                          "id": "truyen-hinh-youtube-34-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=zvDtmXuQrqM"
@@ -1386,7 +1426,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-34",
+              "id": "truyen-hinh-youtube-35",
               "name": "Bạn Muốn Hẹn Hò 2026 | Tập 51 (19/12/2026)",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1405,15 +1445,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-34-source",
+                  "id": "truyen-hinh-youtube-35-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-34-content",
+                      "id": "truyen-hinh-youtube-35-content",
                       "name": "Bạn Muốn Hẹn Hò 2026 | Tập 51 (19/12/2026)",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-34-stream-0",
+                          "id": "truyen-hinh-youtube-35-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=J2YasAWibqY"
@@ -1426,7 +1466,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-35",
+              "id": "truyen-hinh-youtube-36",
               "name": "Điểm đáng lưu ý về quy định PCCC khu vực sạc xe điện tại chung cư",
               "subtitle": "HTV - Giải trí",
               "is_live": false,
@@ -1445,58 +1485,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-35-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-35-content",
-                      "name": "Điểm đáng lưu ý về quy định PCCC khu vực sạc xe điện tại chung cư",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-35-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=AYQ3Mh2d2_w"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-36",
-              "name": "Bố trí trạm sạc xe điện sao cho an toàn?",
-              "subtitle": "HTV - Giải trí",
-              "is_live": false,
-              "sport": "HTV - Giải trí",
-              "home_logo": "https://i.ytimg.com/vi/RtgGsYaVqiE/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/RtgGsYaVqiE/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-36-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-36-content",
-                      "name": "Bố trí trạm sạc xe điện sao cho an toàn?",
+                      "name": "Điểm đáng lưu ý về quy định PCCC khu vực sạc xe điện tại chung cư",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-36-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=RtgGsYaVqiE"
+                            "url": "https://www.youtube.com/watch?v=AYQ3Mh2d2_w"
                           }
                         }
                       ]
