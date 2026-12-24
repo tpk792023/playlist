@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-23T18:19:20+00:00",
+  "generated_at": "2026-12-24T00:58:20+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-23T18:19:20+00:00",
+      "generated_at": "2026-12-24T00:58:20+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,6 +19,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
+              "name": "Thời tiết 24/12: Từ đêm nay, không khí lạnh tăng cường mạnh, miền Bắc sắp rét đậm, rét hại | VTV24",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/NFhLFUEV46M/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/NFhLFUEV46M/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-1-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-1-content",
+                      "name": "Thời tiết 24/12: Từ đêm nay, không khí lạnh tăng cường mạnh, miền Bắc sắp rét đậm, rét hại | VTV24",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=NFhLFUEV46M"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-2",
               "name": "Cảnh giác thông tin sai lệch về niên hạn sử dụng xe máy | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -37,15 +77,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-1-source",
+                  "id": "truyen-hinh-youtube-2-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-1-content",
+                      "id": "truyen-hinh-youtube-2-content",
                       "name": "Cảnh giác thông tin sai lệch về niên hạn sử dụng xe máy | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "id": "truyen-hinh-youtube-2-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=_usQFqMoZsI"
@@ -58,7 +98,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-2",
+              "id": "truyen-hinh-youtube-3",
               "name": "Tin tặc liên tục tấn công các cơ quan báo chí Châu Âu | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -77,15 +117,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-2-source",
+                  "id": "truyen-hinh-youtube-3-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-2-content",
+                      "id": "truyen-hinh-youtube-3-content",
                       "name": "Tin tặc liên tục tấn công các cơ quan báo chí Châu Âu | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=pUZoIToxK-k"
@@ -98,7 +138,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-3",
+              "id": "truyen-hinh-youtube-4",
               "name": "Bên trong buồng lái mô phỏng xe tăng T-54B/T-55 \"Made in Vietnam\" có gì? | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -117,15 +157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-3-source",
+                  "id": "truyen-hinh-youtube-4-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-3-content",
+                      "id": "truyen-hinh-youtube-4-content",
                       "name": "Bên trong buồng lái mô phỏng xe tăng T-54B/T-55 \"Made in Vietnam\" có gì? | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-3-stream-0",
+                          "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=ChjTTE3s5d0"
@@ -138,7 +178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-4",
+              "id": "truyen-hinh-youtube-5",
               "name": "Bắc Ninh: Đốt than hoa trong phòng kín, hai vợ chồng bị tổn thương não | Cụm tin | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -157,15 +197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-4-source",
+                  "id": "truyen-hinh-youtube-5-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-4-content",
+                      "id": "truyen-hinh-youtube-5-content",
                       "name": "Bắc Ninh: Đốt than hoa trong phòng kín, hai vợ chồng bị tổn thương não | Cụm tin | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-4-stream-0",
+                          "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=Jio5btUUnA0"
@@ -178,7 +218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-5",
+              "id": "truyen-hinh-youtube-6",
               "name": "Thời sự toàn cảnh 23/12: Nghị sĩ Mỹ phản đối hành động quân sự nhắm vào Cuba | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -197,58 +237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-5-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-5-content",
-                      "name": "Thời sự toàn cảnh 23/12: Nghị sĩ Mỹ phản đối hành động quân sự nhắm vào Cuba | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-5-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=62c5S7O55Bc"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-6",
-              "name": "Nhân rộng mô hình \"Bình dân học vụ số\" | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/ppLNshBk6GI/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/ppLNshBk6GI/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-6-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "Nhân rộng mô hình \"Bình dân học vụ số\" | VTV24",
+                      "name": "Thời sự toàn cảnh 23/12: Nghị sĩ Mỹ phản đối hành động quân sự nhắm vào Cuba | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ppLNshBk6GI"
+                            "url": "https://www.youtube.com/watch?v=62c5S7O55Bc"
                           }
                         }
                       ]
@@ -1099,14 +1099,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
-              "name": "TP. Hồ Chí Minh: Phá ổ trộm chó liên địa bàn, lộ luôn đường dây ma túy",
+              "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 24/12/2026 | HTV NewZ | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/MLGTJDrQGXA/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/w3DSEWw7WqQ/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/MLGTJDrQGXA/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/w3DSEWw7WqQ/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1122,13 +1122,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-27-content",
-                      "name": "TP. Hồ Chí Minh: Phá ổ trộm chó liên địa bàn, lộ luôn đường dây ma túy",
+                      "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 24/12/2026 | HTV NewZ | HTV TIN TỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-27-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=MLGTJDrQGXA"
+                            "url": "https://www.youtube.com/watch?v=w3DSEWw7WqQ"
                           }
                         }
                       ]
@@ -1139,14 +1139,14 @@
             },
             {
               "id": "truyen-hinh-youtube-28",
-              "name": "60 Giây Chiều - Ngày 22/12/2026 | HTV Tin tức",
+              "name": "Bài ca dự báo thị trường A.I. ngày 24/12",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/LuG6uLJaQzQ/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/UK8DPd7buAc/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/LuG6uLJaQzQ/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/UK8DPd7buAc/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1162,13 +1162,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-28-content",
-                      "name": "60 Giây Chiều - Ngày 22/12/2026 | HTV Tin tức",
+                      "name": "Bài ca dự báo thị trường A.I. ngày 24/12",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=LuG6uLJaQzQ"
+                            "url": "https://www.youtube.com/watch?v=UK8DPd7buAc"
                           }
                         }
                       ]
@@ -1219,14 +1219,14 @@
             },
             {
               "id": "truyen-hinh-youtube-30",
-              "name": "Khởi tố, bắt tạm giam chủ tài khoản tiktok “Tam hoàng Phong sát\"",
+              "name": "TP. Hồ Chí Minh: Phá ổ trộm chó liên địa bàn, lộ luôn đường dây ma túy",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/8K9Vksd4yKU/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/MLGTJDrQGXA/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/8K9Vksd4yKU/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/MLGTJDrQGXA/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1242,13 +1242,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-30-content",
-                      "name": "Khởi tố, bắt tạm giam chủ tài khoản tiktok “Tam hoàng Phong sát\"",
+                      "name": "TP. Hồ Chí Minh: Phá ổ trộm chó liên địa bàn, lộ luôn đường dây ma túy",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=8K9Vksd4yKU"
+                            "url": "https://www.youtube.com/watch?v=MLGTJDrQGXA"
                           }
                         }
                       ]
@@ -1259,14 +1259,14 @@
             },
             {
               "id": "truyen-hinh-youtube-31",
-              "name": "SẮC MÀU CỦA BIỂN | NHỮNG NGƯỜI GÓP PHẦN GIỮ BÌNH YÊN PHỐ BIỂN",
+              "name": "60 Giây Chiều - Ngày 22/12/2026 | HTV Tin tức",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/y_h6nGPKI_U/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/LuG6uLJaQzQ/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/y_h6nGPKI_U/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/LuG6uLJaQzQ/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1282,13 +1282,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-31-content",
-                      "name": "SẮC MÀU CỦA BIỂN | NHỮNG NGƯỜI GÓP PHẦN GIỮ BÌNH YÊN PHỐ BIỂN",
+                      "name": "60 Giây Chiều - Ngày 22/12/2026 | HTV Tin tức",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-31-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=y_h6nGPKI_U"
+                            "url": "https://www.youtube.com/watch?v=LuG6uLJaQzQ"
                           }
                         }
                       ]
@@ -1723,6 +1723,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-42",
+              "name": "Muốn là bến đỗ của nàng, nên Phong ngỏ ý nhẹ nhàng vậy thôi! | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/OH2mQ2hDsyU/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/OH2mQ2hDsyU/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-42-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-42-content",
+                      "name": "Muốn là bến đỗ của nàng, nên Phong ngỏ ý nhẹ nhàng vậy thôi! | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=OH2mQ2hDsyU"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-43",
               "name": "NỖI ĐAU KÝ ỨC - Tập 33[2]: Diệp nhận ra càng nhường nhịn, càng bị Thiên Nga làm tổn thương",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,15 +1781,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
+                  "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-42-content",
+                      "id": "truyen-hinh-youtube-43-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 33[2]: Diệp nhận ra càng nhường nhịn, càng bị Thiên Nga làm tổn thương",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=S_1H-iI3ed8"
@@ -1762,7 +1802,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-43",
+              "id": "truyen-hinh-youtube-44",
               "name": "NỖI ĐAU KÝ ỨC - Tập 33[1]: Thiên Nga ôm mộng hẹn hò, thất vọng khi Phong dẫn Diệp đi cùng",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1781,15 +1821,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-43-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-43-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 33[1]: Thiên Nga ôm mộng hẹn hò, thất vọng khi Phong dẫn Diệp đi cùng",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=zAHgCIieWHQ"
@@ -1802,7 +1842,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-44",
+              "id": "truyen-hinh-youtube-45",
               "name": "Tạm gác mọi lo toan, cặp đôi thành thị tận hưởng cuộc sống bình dị ở quê | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1821,15 +1861,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-44-source",
+                  "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-44-content",
+                      "id": "truyen-hinh-youtube-45-content",
                       "name": "Tạm gác mọi lo toan, cặp đôi thành thị tận hưởng cuộc sống bình dị ở quê | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-44-stream-0",
+                          "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=jQAyhViZs5s"
@@ -1842,7 +1882,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-45",
+              "id": "truyen-hinh-youtube-46",
               "name": "NỖI ĐAU KÝ ỨC Tập 33 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1861,58 +1901,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-45-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-45-content",
-                      "name": "NỖI ĐAU KÝ ỨC Tập 33 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-45-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=9SzLF5k7OoE"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-46",
-              "name": "NỖI ĐAU KÝ ỨC - Tập 32[3]: Phụ huynh hai bên quyết liệt ngăn cấm \"mối tình ảo tưởng\" của Nga",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/k35VY8pFUeQ/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/k35VY8pFUeQ/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-46-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-46-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 32[3]: Phụ huynh hai bên quyết liệt ngăn cấm \"mối tình ảo tưởng\" của Nga",
+                      "name": "NỖI ĐAU KÝ ỨC Tập 33 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-46-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=k35VY8pFUeQ"
+                            "url": "https://www.youtube.com/watch?v=9SzLF5k7OoE"
                           }
                         }
                       ]
