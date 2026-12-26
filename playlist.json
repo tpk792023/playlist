@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-25T20:18:28+00:00",
+  "generated_at": "2026-12-26T00:42:55+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-25T20:18:28+00:00",
+      "generated_at": "2026-12-26T00:42:55+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -1683,6 +1683,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-41",
+              "name": "Chuyện tình cảm của Diệp mà bị lộ là nhờ công của ''camera chạy bằng cơm'' Minh Mẫn | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/la16py7TD5A/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/la16py7TD5A/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-41-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-41-content",
+                      "name": "Chuyện tình cảm của Diệp mà bị lộ là nhờ công của ''camera chạy bằng cơm'' Minh Mẫn | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-41-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=la16py7TD5A"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-42",
               "name": "NỖI ĐAU KÝ ỨC Tập 35 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1701,15 +1741,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-41-source",
+                  "id": "truyen-hinh-youtube-42-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-41-content",
+                      "id": "truyen-hinh-youtube-42-content",
                       "name": "NỖI ĐAU KÝ ỨC Tập 35 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-41-stream-0",
+                          "id": "truyen-hinh-youtube-42-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=MDPLTZEdgtI"
@@ -1722,7 +1762,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-42",
+              "id": "truyen-hinh-youtube-43",
               "name": "NỖI ĐAU KÝ ỨC - Tập 35[2]: Nga nhờ Diệp se duyên với Phong, nào hay chị gái đã nhận lời yêu anh",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,15 +1781,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
+                  "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-42-content",
+                      "id": "truyen-hinh-youtube-43-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 35[2]: Nga nhờ Diệp se duyên với Phong, nào hay chị gái đã nhận lời yêu anh",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=48tIBDvKqeA"
@@ -1762,7 +1802,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-43",
+              "id": "truyen-hinh-youtube-44",
               "name": "NỖI ĐAU KÝ ỨC - Tập 35[1]: Diệp định nhường hạnh phúc cho Nga, Phong nói một câu khiến cô xiêu lòng",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1781,15 +1821,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-43-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-43-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 35[1]: Diệp định nhường hạnh phúc cho Nga, Phong nói một câu khiến cô xiêu lòng",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=tjptPYTB79Q"
@@ -1802,7 +1842,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-44",
+              "id": "truyen-hinh-youtube-45",
               "name": "Thương bạn gái chịu nhiều thiệt thòi, Phong hứa sẽ không để Diệp cô đơn nữa! | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1821,58 +1861,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-44-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-44-content",
-                      "name": "Thương bạn gái chịu nhiều thiệt thòi, Phong hứa sẽ không để Diệp cô đơn nữa! | NỖI ĐAU KÝ ỨC",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-44-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=6XdpMWSlFck"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-45",
-              "name": "NỖI ĐAU KÝ ỨC - Tập 34[3]: Hoàng Phong thật lòng yêu, vì sao Ngọc Diệp không dám đón nhận?",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/3f5itcKH0D8/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/3f5itcKH0D8/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-45-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 34[3]: Hoàng Phong thật lòng yêu, vì sao Ngọc Diệp không dám đón nhận?",
+                      "name": "Thương bạn gái chịu nhiều thiệt thòi, Phong hứa sẽ không để Diệp cô đơn nữa! | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=3f5itcKH0D8"
+                            "url": "https://www.youtube.com/watch?v=6XdpMWSlFck"
                           }
                         }
                       ]
