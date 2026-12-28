@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-27T19:15:50+00:00",
+  "generated_at": "2026-12-28T00:22:14+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-27T19:15:50+00:00",
+      "generated_at": "2026-12-28T00:22:14+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -1603,6 +1603,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-39",
+              "name": "[Trailer] Giới thiệu phim NỖI ĐAU KÝ ỨC | Ông Bình tái ngộ người xưa trong hoàn cảnh trớ trêu...",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/SN-eNfJ9WuU/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/SN-eNfJ9WuU/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-39-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-39-content",
+                      "name": "[Trailer] Giới thiệu phim NỖI ĐAU KÝ ỨC | Ông Bình tái ngộ người xưa trong hoàn cảnh trớ trêu...",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-39-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=SN-eNfJ9WuU"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-40",
               "name": "Cô Lành trúng độc đắc vẫn không dám tiêu, suýt mắc bẫy lãi 30% | Hẻm Không Tình Yêu | Tập 155",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1621,15 +1661,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-39-source",
+                  "id": "truyen-hinh-youtube-40-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-39-content",
+                      "id": "truyen-hinh-youtube-40-content",
                       "name": "Cô Lành trúng độc đắc vẫn không dám tiêu, suýt mắc bẫy lãi 30% | Hẻm Không Tình Yêu | Tập 155",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-39-stream-0",
+                          "id": "truyen-hinh-youtube-40-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=CsjXrE-k6Bc"
@@ -1642,7 +1682,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-40",
+              "id": "truyen-hinh-youtube-41",
               "name": "NỖI ĐAU KÝ ỨC - Tập 36[3]: Không ép được Diệp chia tay Phong, ông Tùng tìm đến bà Châu",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1661,15 +1701,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-40-source",
+                  "id": "truyen-hinh-youtube-41-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-40-content",
+                      "id": "truyen-hinh-youtube-41-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 36[3]: Không ép được Diệp chia tay Phong, ông Tùng tìm đến bà Châu",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-40-stream-0",
+                          "id": "truyen-hinh-youtube-41-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=3gTY9-SPp10"
@@ -1682,7 +1722,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-41",
+              "id": "truyen-hinh-youtube-42",
               "name": "NGƯỜI DƯNG TRONG NHÀ - Tập 13: Dâu vừa đòi LY HÔN, nhà chồng đã manh nha TRỔ NGHIỆP | Phim Ngắn 2026",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1701,15 +1741,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-41-source",
+                  "id": "truyen-hinh-youtube-42-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-41-content",
+                      "id": "truyen-hinh-youtube-42-content",
                       "name": "NGƯỜI DƯNG TRONG NHÀ - Tập 13: Dâu vừa đòi LY HÔN, nhà chồng đã manh nha TRỔ NGHIỆP | Phim Ngắn 2026",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-41-stream-0",
+                          "id": "truyen-hinh-youtube-42-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=b3NINh8XgAM"
@@ -1722,7 +1762,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-42",
+              "id": "truyen-hinh-youtube-43",
               "name": "GÀ CƯNG LÊN MÂM🔥 Phim Hài Tết 2027 🔥 Phim Hai Lúa 🎶Phim Việt Nam Hay Mới Nhất 2027 🎶 Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,58 +1781,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-42-content",
-                      "name": "GÀ CƯNG LÊN MÂM🔥 Phim Hài Tết 2027 🔥 Phim Hai Lúa 🎶Phim Việt Nam Hay Mới Nhất 2027 🎶 Phim THVL",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-42-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=iFJwzHYDPwc"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-43",
-              "name": "DÂU RỂ TRỜI ĐÁNH | Phim Truyện Việt Nam Hay Mới Nhất 2026 | Phim Việt Nam 2026 | Phim THVL",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/Dj1TSXytiuk/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/Dj1TSXytiuk/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-43-content",
-                      "name": "DÂU RỂ TRỜI ĐÁNH | Phim Truyện Việt Nam Hay Mới Nhất 2026 | Phim Việt Nam 2026 | Phim THVL",
+                      "name": "GÀ CƯNG LÊN MÂM🔥 Phim Hài Tết 2027 🔥 Phim Hai Lúa 🎶Phim Việt Nam Hay Mới Nhất 2027 🎶 Phim THVL",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=Dj1TSXytiuk"
+                            "url": "https://www.youtube.com/watch?v=iFJwzHYDPwc"
                           }
                         }
                       ]
