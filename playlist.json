@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2026-12-31T19:09:38+00:00",
+  "generated_at": "2027-01-01T01:43:19+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2026-12-31T19:09:38+00:00",
+      "generated_at": "2027-01-01T01:43:19+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,14 +19,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
-              "name": "Thời sự toàn cảnh tối 31/12: 10 sự kiện, vấn đề nổi bật năm 2026 | VTV24",
+              "name": "Tưng bừng chào đón năm mới 2027 | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/zjdAXKA_xzo/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/pUpRlqQ6Y3Q/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/zjdAXKA_xzo/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/pUpRlqQ6Y3Q/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -42,13 +42,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-1-content",
-                      "name": "Thời sự toàn cảnh tối 31/12: 10 sự kiện, vấn đề nổi bật năm 2026 | VTV24",
+                      "name": "Tưng bừng chào đón năm mới 2027 | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-1-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=zjdAXKA_xzo"
+                            "url": "https://www.youtube.com/watch?v=pUpRlqQ6Y3Q"
                           }
                         }
                       ]
@@ -59,14 +59,14 @@
             },
             {
               "id": "truyen-hinh-youtube-2",
-              "name": "Nhóm người nước ngoài thuê chung cư vận hành đánh bạc trực tuyến | VTV24",
+              "name": "Ứng dụng công nghệ nâng cao hiệu quả sắp xếp vị trí việc làm | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/SN4ammdJGP0/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/jPZRdLq8-GI/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/SN4ammdJGP0/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/jPZRdLq8-GI/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -82,13 +82,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-2-content",
-                      "name": "Nhóm người nước ngoài thuê chung cư vận hành đánh bạc trực tuyến | VTV24",
+                      "name": "Ứng dụng công nghệ nâng cao hiệu quả sắp xếp vị trí việc làm | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-2-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=SN4ammdJGP0"
+                            "url": "https://www.youtube.com/watch?v=jPZRdLq8-GI"
                           }
                         }
                       ]
@@ -99,14 +99,14 @@
             },
             {
               "id": "truyen-hinh-youtube-3",
-              "name": "Niềm vui đoàn tụ sau đợt trao đổi tù binh Nga - Ucraina | Cụm tin Quốc tế | VTV24",
+              "name": "Thật - Giả, Kiểm chứng: Rủi ro khi đứng tên vay hộ | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/pSgpa2MCggE/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/DgBsVUz-L0I/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/pSgpa2MCggE/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/DgBsVUz-L0I/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -122,13 +122,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-3-content",
-                      "name": "Niềm vui đoàn tụ sau đợt trao đổi tù binh Nga - Ucraina | Cụm tin Quốc tế | VTV24",
+                      "name": "Thật - Giả, Kiểm chứng: Rủi ro khi đứng tên vay hộ | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=pSgpa2MCggE"
+                            "url": "https://www.youtube.com/watch?v=DgBsVUz-L0I"
                           }
                         }
                       ]
@@ -139,14 +139,14 @@
             },
             {
               "id": "truyen-hinh-youtube-4",
-              "name": "Landshow - Tiềm năng bất động sản ven sông | VTV24",
+              "name": "Cảnh báo xuất hóa đơn tăng đột biến trước thời điểm hết hạn giảm thuế | Cụm tin | VTV24 | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/TO23iE5AaBc/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/k2j6Xp0ho4w/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/TO23iE5AaBc/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/k2j6Xp0ho4w/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -162,13 +162,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-4-content",
-                      "name": "Landshow - Tiềm năng bất động sản ven sông | VTV24",
+                      "name": "Cảnh báo xuất hóa đơn tăng đột biến trước thời điểm hết hạn giảm thuế | Cụm tin | VTV24 | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=TO23iE5AaBc"
+                            "url": "https://www.youtube.com/watch?v=k2j6Xp0ho4w"
                           }
                         }
                       ]
@@ -179,14 +179,14 @@
             },
             {
               "id": "truyen-hinh-youtube-5",
-              "name": "Nhạc sĩ Phạm Tuyên - Những giai điệu đi cùng đất nước | VTV24",
+              "name": "10 sự kiện, vấn đề nổi bật năm 2026: Một năm của những quyết sách lớn và những con số kỷ lục | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/3nr13vYaOGE/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/4TCRx0zVnxA/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/3nr13vYaOGE/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/4TCRx0zVnxA/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -202,13 +202,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-5-content",
-                      "name": "Nhạc sĩ Phạm Tuyên - Những giai điệu đi cùng đất nước | VTV24",
+                      "name": "10 sự kiện, vấn đề nổi bật năm 2026: Một năm của những quyết sách lớn và những con số kỷ lục | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=3nr13vYaOGE"
+                            "url": "https://www.youtube.com/watch?v=4TCRx0zVnxA"
                           }
                         }
                       ]
@@ -219,14 +219,14 @@
             },
             {
               "id": "truyen-hinh-youtube-6",
-              "name": "VAT về 10% từ ngày 01/01/2027, nhiều doanh nghiệp thông báo điều chỉnh giá | Cụm tin | VTV24",
+              "name": "Thời tiết ngày 01/01: Bắc Bộ có không khí lạnh tăng cường, trời rét kéo dài | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
               "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/eX23saeFkgk/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/uwkNFdrm7rw/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/eX23saeFkgk/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/uwkNFdrm7rw/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -242,13 +242,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "VAT về 10% từ ngày 01/01/2027, nhiều doanh nghiệp thông báo điều chỉnh giá | Cụm tin | VTV24",
+                      "name": "Thời tiết ngày 01/01: Bắc Bộ có không khí lạnh tăng cường, trời rét kéo dài | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=eX23saeFkgk"
+                            "url": "https://www.youtube.com/watch?v=uwkNFdrm7rw"
                           }
                         }
                       ]
@@ -1099,14 +1099,14 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
-              "name": "CHỦ TỊCH UBND TP. HỒ CHÍ MINH YÊU CẦU CÁC SỞ, NGÀNH ĐẨY NHANH THỰC HIỆN CÁC CAM KẾT VỚI THANH NIÊN",
+              "name": "BÀI CA DỰ BÁO THỊ TRƯỜNG A.I. NGÀY 1/1/2027",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/TvWvdP1udJc/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/LkCRlBK0jM0/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/TvWvdP1udJc/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/LkCRlBK0jM0/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1122,13 +1122,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-27-content",
-                      "name": "CHỦ TỊCH UBND TP. HỒ CHÍ MINH YÊU CẦU CÁC SỞ, NGÀNH ĐẨY NHANH THỰC HIỆN CÁC CAM KẾT VỚI THANH NIÊN",
+                      "name": "BÀI CA DỰ BÁO THỊ TRƯỜNG A.I. NGÀY 1/1/2027",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-27-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=TvWvdP1udJc"
+                            "url": "https://www.youtube.com/watch?v=LkCRlBK0jM0"
                           }
                         }
                       ]
@@ -1139,14 +1139,14 @@
             },
             {
               "id": "truyen-hinh-youtube-28",
-              "name": "BIGBANG TRỞ LẠI: CƠN SỐT TOÀN CẦU SAU 20 NĂM",
+              "name": "CHÍNH THỨC CÔNG BỐ: 10 DẤU ẤN NỔI BẬT TP. HỒ CHÍ MINH 2026",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/wh6uTijHdV4/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/l961UuCbrKE/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/wh6uTijHdV4/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/l961UuCbrKE/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1162,13 +1162,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-28-content",
-                      "name": "BIGBANG TRỞ LẠI: CƠN SỐT TOÀN CẦU SAU 20 NĂM",
+                      "name": "CHÍNH THỨC CÔNG BỐ: 10 DẤU ẤN NỔI BẬT TP. HỒ CHÍ MINH 2026",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-28-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=wh6uTijHdV4"
+                            "url": "https://www.youtube.com/watch?v=l961UuCbrKE"
                           }
                         }
                       ]
@@ -1179,14 +1179,14 @@
             },
             {
               "id": "truyen-hinh-youtube-29",
-              "name": "XUNG ĐỘT MỸ - IRAN: EO BIỂN HORMUZ TÊ LIỆT, GIÁ DẦU TĂNG VỌT",
+              "name": "PHÁO HOA RỰC RỠ CHÀO 2027!",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/fQzjVcBVigM/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/emi-WshNTm0/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/fQzjVcBVigM/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/emi-WshNTm0/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1202,13 +1202,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-29-content",
-                      "name": "XUNG ĐỘT MỸ - IRAN: EO BIỂN HORMUZ TÊ LIỆT, GIÁ DẦU TĂNG VỌT",
+                      "name": "PHÁO HOA RỰC RỠ CHÀO 2027!",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=fQzjVcBVigM"
+                            "url": "https://www.youtube.com/watch?v=emi-WshNTm0"
                           }
                         }
                       ]
@@ -1219,14 +1219,14 @@
             },
             {
               "id": "truyen-hinh-youtube-30",
-              "name": "VẮC XIN MRNA VÀ A.I: NHỮNG BƯỚC TIẾN MỚI TRONG ĐIỀU TRỊ UNG THƯ",
+              "name": "Khơi thông nguồn lực siêu đô thị: Cơ chế vượt trội để TP.HCM tăng trưởng 2 con số | HTV Tin tức",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/DDmkj24hw2A/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/icb9ybTRt3Q/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/DDmkj24hw2A/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/icb9ybTRt3Q/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1242,13 +1242,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-30-content",
-                      "name": "VẮC XIN MRNA VÀ A.I: NHỮNG BƯỚC TIẾN MỚI TRONG ĐIỀU TRỊ UNG THƯ",
+                      "name": "Khơi thông nguồn lực siêu đô thị: Cơ chế vượt trội để TP.HCM tăng trưởng 2 con số | HTV Tin tức",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=DDmkj24hw2A"
+                            "url": "https://www.youtube.com/watch?v=icb9ybTRt3Q"
                           }
                         }
                       ]
@@ -1259,14 +1259,14 @@
             },
             {
               "id": "truyen-hinh-youtube-31",
-              "name": "CUỘC CHIẾN CHIP A.I. MỸ: TRUNG VÀ BÊ BỐI NVIDIA",
+              "name": "TP.HCM - Thành phố nghĩa tình: Hơn 2.329 tỷ chăm lo Tết 2027, miễn vé 134 tuyến buýt | HTV Tin tức",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
               "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/53dUL4IvGSo/hqdefault.jpg",
+              "home_logo": "https://i.ytimg.com/vi/ZyLwgl-A4q0/hqdefault.jpg",
               "away_logo": "",
               "image": {
-                "url": "https://i.ytimg.com/vi/53dUL4IvGSo/hqdefault.jpg",
+                "url": "https://i.ytimg.com/vi/ZyLwgl-A4q0/hqdefault.jpg",
                 "height": 480,
                 "width": 640,
                 "display": "cover",
@@ -1282,13 +1282,13 @@
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-31-content",
-                      "name": "CUỘC CHIẾN CHIP A.I. MỸ: TRUNG VÀ BÊ BỐI NVIDIA",
+                      "name": "TP.HCM - Thành phố nghĩa tình: Hơn 2.329 tỷ chăm lo Tết 2027, miễn vé 134 tuyến buýt | HTV Tin tức",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-31-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=53dUL4IvGSo"
+                            "url": "https://www.youtube.com/watch?v=ZyLwgl-A4q0"
                           }
                         }
                       ]
@@ -1723,6 +1723,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-42",
+              "name": "Mặt dày nói xấu chị gái, Thiên Nga nhận ngay gáo nước lạnh từ Hoàng Phong! | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/JfZsp1jsW4M/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/JfZsp1jsW4M/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-42-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-42-content",
+                      "name": "Mặt dày nói xấu chị gái, Thiên Nga nhận ngay gáo nước lạnh từ Hoàng Phong! | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=JfZsp1jsW4M"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-43",
               "name": "NỖI ĐAU KÝ ỨC Tập 40 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,15 +1781,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
+                  "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-42-content",
+                      "id": "truyen-hinh-youtube-43-content",
                       "name": "NỖI ĐAU KÝ ỨC Tập 40 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=kKjDK3-VpSA"
@@ -1762,7 +1802,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-43",
+              "id": "truyen-hinh-youtube-44",
               "name": "NỖI ĐAU KÝ ỨC - Tập 40[2]: Phong dập tắt hy vọng của Nga: Đời này chỉ yêu và cưới Diệp",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1781,15 +1821,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-43-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-43-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 40[2]: Phong dập tắt hy vọng của Nga: Đời này chỉ yêu và cưới Diệp",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=UVJ6Ppv-Fn8"
@@ -1802,7 +1842,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-44",
+              "id": "truyen-hinh-youtube-45",
               "name": "NỖI ĐAU KÝ ỨC - Tập 40[1]: Bị chị gái dạy dỗ, Thiên Nga lập tức tung át chủ bài dằn mặt Diệp",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1821,15 +1861,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-44-source",
+                  "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-44-content",
+                      "id": "truyen-hinh-youtube-45-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 40[1]: Bị chị gái dạy dỗ, Thiên Nga lập tức tung át chủ bài dằn mặt Diệp",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-44-stream-0",
+                          "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=6epUK9AnSDI"
@@ -1842,7 +1882,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-45",
+              "id": "truyen-hinh-youtube-46",
               "name": "Không kịp giải thích, Diệp đã bị mẹ của bạn trai gắn mác ''đào mỏ''! | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1861,58 +1901,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-45-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-45-content",
-                      "name": "Không kịp giải thích, Diệp đã bị mẹ của bạn trai gắn mác ''đào mỏ''! | NỖI ĐAU KÝ ỨC",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-45-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=bQknOXm3ur4"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-46",
-              "name": "NỖI ĐAU KÝ ỨC - Tập 39[3]: Bà Hiền gọi điện hỏi thăm, Diệp ấm lòng trước sự quan tâm chân thành",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/bA63-Dt8eKE/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/bA63-Dt8eKE/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-46-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-46-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 39[3]: Bà Hiền gọi điện hỏi thăm, Diệp ấm lòng trước sự quan tâm chân thành",
+                      "name": "Không kịp giải thích, Diệp đã bị mẹ của bạn trai gắn mác ''đào mỏ''! | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-46-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=bA63-Dt8eKE"
+                            "url": "https://www.youtube.com/watch?v=bQknOXm3ur4"
                           }
                         }
                       ]
