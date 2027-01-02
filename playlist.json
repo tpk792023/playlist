@@ -1,14 +1,14 @@
 {
   "id": "kenh-mien-phi-cua-thay",
   "name": "Kênh miễn phí của Thầy",
-  "generated_at": "2027-01-01T19:09:49+00:00",
+  "generated_at": "2027-01-02T01:44:55+00:00",
   "groups": [],
   "providers": [
     {
       "id": "truyen-hinh-youtube",
       "name": "Truyền hình & YouTube",
       "url": "https://www.youtube.com/",
-      "generated_at": "2027-01-01T19:09:49+00:00",
+      "generated_at": "2027-01-02T01:44:55+00:00",
       "crawl_status": "ok",
       "groups": [
         {
@@ -19,6 +19,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-1",
+              "name": "Nhiều ngân hàng tăng phí thông báo biến động số dư từ 01/01/2027 | Cụm tin",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/wt4v-JS_NwM/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/wt4v-JS_NwM/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-1-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-1-content",
+                      "name": "Nhiều ngân hàng tăng phí thông báo biến động số dư từ 01/01/2027 | Cụm tin",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=wt4v-JS_NwM"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-2",
+              "name": "Thời tiết 2 ngày nghỉ cuối Tết Dương lịch: Bắc Bộ trời rét, có nơi dưới 8 độ C; Nam Bộ nắng nóng",
+              "subtitle": "VTV24 - Thời sự",
+              "is_live": false,
+              "sport": "VTV24 - Thời sự",
+              "home_logo": "https://i.ytimg.com/vi/dqu2uKcSZo4/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/dqu2uKcSZo4/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-2-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-2-content",
+                      "name": "Thời tiết 2 ngày nghỉ cuối Tết Dương lịch: Bắc Bộ trời rét, có nơi dưới 8 độ C; Nam Bộ nắng nóng",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=dqu2uKcSZo4"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-3",
               "name": "Bức tranh công nghệ Việt Nam 2026: Từ cơn sốt A.I, hạ tầng dữ liệu đến đường đua chip bán dẫn",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -37,15 +117,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-1-source",
+                  "id": "truyen-hinh-youtube-3-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-1-content",
+                      "id": "truyen-hinh-youtube-3-content",
                       "name": "Bức tranh công nghệ Việt Nam 2026: Từ cơn sốt A.I, hạ tầng dữ liệu đến đường đua chip bán dẫn",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-1-stream-0",
+                          "id": "truyen-hinh-youtube-3-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=gtFH4abTCRE"
@@ -58,7 +138,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-2",
+              "id": "truyen-hinh-youtube-4",
               "name": "Cảnh báo nắng nóng, khô hạn và thiên tai cực đoan năm 2027 | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -77,15 +157,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-2-source",
+                  "id": "truyen-hinh-youtube-4-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-2-content",
+                      "id": "truyen-hinh-youtube-4-content",
                       "name": "Cảnh báo nắng nóng, khô hạn và thiên tai cực đoan năm 2027 | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-2-stream-0",
+                          "id": "truyen-hinh-youtube-4-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=xzq1orXaGpc"
@@ -98,7 +178,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-3",
+              "id": "truyen-hinh-youtube-5",
               "name": "Cuba tăng cường hiện diện quân sự tại La Habana | Cụm tin Quốc tế | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -117,15 +197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-3-source",
+                  "id": "truyen-hinh-youtube-5-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-3-content",
+                      "id": "truyen-hinh-youtube-5-content",
                       "name": "Cuba tăng cường hiện diện quân sự tại La Habana | Cụm tin Quốc tế | VTV24",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-3-stream-0",
+                          "id": "truyen-hinh-youtube-5-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=JPTypgSlMbk"
@@ -138,7 +218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-4",
+              "id": "truyen-hinh-youtube-6",
               "name": "Thời sự toàn cảnh tối 01/01: Nội lực Việt Nam trong năm tăng tốc 2027 | VTV24",
               "subtitle": "VTV24 - Thời sự",
               "is_live": false,
@@ -157,98 +237,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-4-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-4-content",
-                      "name": "Thời sự toàn cảnh tối 01/01: Nội lực Việt Nam trong năm tăng tốc 2027 | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-4-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=VHf8CngypR4"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-5",
-              "name": "Chương trình quốc tế ở trường tư: Giữ gốc để vững ngọn | Điểm chạm chính sách | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/ABdWm05p8f4/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/ABdWm05p8f4/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-5-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-5-content",
-                      "name": "Chương trình quốc tế ở trường tư: Giữ gốc để vững ngọn | Điểm chạm chính sách | VTV24",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-5-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ABdWm05p8f4"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-6",
-              "name": "Thiêng liêng Lễ thượng cờ đầu tiên của năm mới trên Quảng trường Ba Đình | Cụm tin | VTV24",
-              "subtitle": "VTV24 - Thời sự",
-              "is_live": false,
-              "sport": "VTV24 - Thời sự",
-              "home_logo": "https://i.ytimg.com/vi/ClRiyFAdnro/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/ClRiyFAdnro/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-6-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-6-content",
-                      "name": "Thiêng liêng Lễ thượng cờ đầu tiên của năm mới trên Quảng trường Ba Đình | Cụm tin | VTV24",
+                      "name": "Thời sự toàn cảnh tối 01/01: Nội lực Việt Nam trong năm tăng tốc 2027 | VTV24",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-6-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ClRiyFAdnro"
+                            "url": "https://www.youtube.com/watch?v=VHf8CngypR4"
                           }
                         }
                       ]
@@ -1099,6 +1099,86 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-27",
+              "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 02/01/2027 | HTV NewZ | HTV TIN TỨC",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/pdIH4x3fD7M/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/pdIH4x3fD7M/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-27-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-27-content",
+                      "name": "BẢN TIN THỜI SỰ HTV SÁNG 6G | 02/01/2027 | HTV NewZ | HTV TIN TỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=pdIH4x3fD7M"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-28",
+              "name": "BÀI CA DỰ BÁO THỊ TRƯỜNG A.I. NGÀY 2/1",
+              "subtitle": "HTV - Tin tức",
+              "is_live": false,
+              "sport": "HTV - Tin tức",
+              "home_logo": "https://i.ytimg.com/vi/qMEdSAMhEc0/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/qMEdSAMhEc0/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-28-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-28-content",
+                      "name": "BÀI CA DỰ BÁO THỊ TRƯỜNG A.I. NGÀY 2/1",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=qMEdSAMhEc0"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-29",
               "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 01/01/2027 | HTV TIN TỨC",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1117,15 +1197,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-27-source",
+                  "id": "truyen-hinh-youtube-29-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-27-content",
+                      "id": "truyen-hinh-youtube-29-content",
                       "name": "🔴 TRỰC TIẾP THỜI SỰ HTV 20G | 01/01/2027 | HTV TIN TỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-27-stream-0",
+                          "id": "truyen-hinh-youtube-29-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=-QWktpMffqg"
@@ -1138,7 +1218,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-28",
+              "id": "truyen-hinh-youtube-30",
               "name": "NGƯỜI DÂN GAZA MONG NĂM 2027 SẼ BÌNH YÊN HƠN",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1157,15 +1237,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-28-source",
+                  "id": "truyen-hinh-youtube-30-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-28-content",
+                      "id": "truyen-hinh-youtube-30-content",
                       "name": "NGƯỜI DÂN GAZA MONG NĂM 2027 SẼ BÌNH YÊN HƠN",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-28-stream-0",
+                          "id": "truyen-hinh-youtube-30-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=fcngTBrWMyI"
@@ -1178,7 +1258,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-29",
+              "id": "truyen-hinh-youtube-31",
               "name": "DỰ BÁO THỜI TIẾT NGÀY 2/1/2027",
               "subtitle": "HTV - Tin tức",
               "is_live": false,
@@ -1197,98 +1277,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-29-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-29-content",
-                      "name": "DỰ BÁO THỜI TIẾT NGÀY 2/1/2027",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-29-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=N62nOwLtQ3s"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-30",
-              "name": "ECUADOR: ĐÀN ÔNG MẶC VÁY, MANG GIÀY CAO GÓT CHẠY ĐUA ĐÓN NĂM MỚI",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/yThhtev5HEA/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/yThhtev5HEA/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
-                  "id": "truyen-hinh-youtube-30-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-30-content",
-                      "name": "ECUADOR: ĐÀN ÔNG MẶC VÁY, MANG GIÀY CAO GÓT CHẠY ĐUA ĐÓN NĂM MỚI",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-30-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=yThhtev5HEA"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-31",
-              "name": "MỸ: ĐÓN NĂM MỚI TƯNG BỪNG Ở NEW YORK",
-              "subtitle": "HTV - Tin tức",
-              "is_live": false,
-              "sport": "HTV - Tin tức",
-              "home_logo": "https://i.ytimg.com/vi/ddL5vjyA0fY/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/ddL5vjyA0fY/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-31-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-31-content",
-                      "name": "MỸ: ĐÓN NĂM MỚI TƯNG BỪNG Ở NEW YORK",
+                      "name": "DỰ BÁO THỜI TIẾT NGÀY 2/1/2027",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-31-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=ddL5vjyA0fY"
+                            "url": "https://www.youtube.com/watch?v=N62nOwLtQ3s"
                           }
                         }
                       ]
@@ -1723,6 +1723,46 @@
           "channels": [
             {
               "id": "truyen-hinh-youtube-42",
+              "name": "Một mình mượn rượu giải sầu, sầu tan chưa hết, dễ bầu người ơi! | NỖI ĐAU KÝ ỨC",
+              "subtitle": "THVL - Phim",
+              "is_live": false,
+              "sport": "THVL - Phim",
+              "home_logo": "https://i.ytimg.com/vi/pUizTpsX7tA/hqdefault.jpg",
+              "away_logo": "",
+              "image": {
+                "url": "https://i.ytimg.com/vi/pUizTpsX7tA/hqdefault.jpg",
+                "height": 480,
+                "width": 640,
+                "display": "cover",
+                "shape": "square"
+              },
+              "type": "single",
+              "display": "thumbnail-only",
+              "labels": [],
+              "sources": [
+                {
+                  "id": "truyen-hinh-youtube-42-source",
+                  "name": "Truyền hình & YouTube",
+                  "contents": [
+                    {
+                      "id": "truyen-hinh-youtube-42-content",
+                      "name": "Một mình mượn rượu giải sầu, sầu tan chưa hết, dễ bầu người ơi! | NỖI ĐAU KÝ ỨC",
+                      "streams": [
+                        {
+                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "name": "Xem",
+                          "remote_data": {
+                            "url": "https://www.youtube.com/watch?v=pUizTpsX7tA"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "truyen-hinh-youtube-43",
               "name": "Phim Trên THVL - Kỳ 572: Gặp gỡ diễn viên HUỲNH HỒNG LOAN và MINH LUÂN | NỖI ĐAU KÝ ỨC",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1741,15 +1781,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-42-source",
+                  "id": "truyen-hinh-youtube-43-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-42-content",
+                      "id": "truyen-hinh-youtube-43-content",
                       "name": "Phim Trên THVL - Kỳ 572: Gặp gỡ diễn viên HUỲNH HỒNG LOAN và MINH LUÂN | NỖI ĐAU KÝ ỨC",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-42-stream-0",
+                          "id": "truyen-hinh-youtube-43-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=Z4SAkUIryUg"
@@ -1762,7 +1802,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-43",
+              "id": "truyen-hinh-youtube-44",
               "name": "NỖI ĐAU KÝ ỨC Tập 41 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1781,15 +1821,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-43-source",
+                  "id": "truyen-hinh-youtube-44-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-43-content",
+                      "id": "truyen-hinh-youtube-44-content",
                       "name": "NỖI ĐAU KÝ ỨC Tập 41 | Phim Truyện Việt Nam Mới Hay Nhất 2026 | Phim Việt Nam Mới 2026 | Phim THVL",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-43-stream-0",
+                          "id": "truyen-hinh-youtube-44-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=YG3owNzjGw0"
@@ -1802,7 +1842,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-44",
+              "id": "truyen-hinh-youtube-45",
               "name": "NỖI ĐAU KÝ ỨC - Tập 41[2]: Thiên Nga được bà Châu cho phép đến tận nhà chăm sóc Phong",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1821,15 +1861,15 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-44-source",
+                  "id": "truyen-hinh-youtube-45-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
-                      "id": "truyen-hinh-youtube-44-content",
+                      "id": "truyen-hinh-youtube-45-content",
                       "name": "NỖI ĐAU KÝ ỨC - Tập 41[2]: Thiên Nga được bà Châu cho phép đến tận nhà chăm sóc Phong",
                       "streams": [
                         {
-                          "id": "truyen-hinh-youtube-44-stream-0",
+                          "id": "truyen-hinh-youtube-45-stream-0",
                           "name": "Xem",
                           "remote_data": {
                             "url": "https://www.youtube.com/watch?v=vz8IN1Mv0f4"
@@ -1842,7 +1882,7 @@
               ]
             },
             {
-              "id": "truyen-hinh-youtube-45",
+              "id": "truyen-hinh-youtube-46",
               "name": "NỖI ĐAU KÝ ỨC - Tập 41[1]: Bà Châu ép chồng ra quyết định đình chỉ công tác của Diệp",
               "subtitle": "THVL - Phim",
               "is_live": false,
@@ -1861,58 +1901,18 @@
               "labels": [],
               "sources": [
                 {
-                  "id": "truyen-hinh-youtube-45-source",
-                  "name": "Truyền hình & YouTube",
-                  "contents": [
-                    {
-                      "id": "truyen-hinh-youtube-45-content",
-                      "name": "NỖI ĐAU KÝ ỨC - Tập 41[1]: Bà Châu ép chồng ra quyết định đình chỉ công tác của Diệp",
-                      "streams": [
-                        {
-                          "id": "truyen-hinh-youtube-45-stream-0",
-                          "name": "Xem",
-                          "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=kKWllxNYsJA"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "truyen-hinh-youtube-46",
-              "name": "Thiên Nga cơm nước, đợi chờ nhưng mà Phong lại ngó lơ, chẳng màng | NỖI ĐAU KÝ ỨC",
-              "subtitle": "THVL - Phim",
-              "is_live": false,
-              "sport": "THVL - Phim",
-              "home_logo": "https://i.ytimg.com/vi/t7oIiQ1ARS8/hqdefault.jpg",
-              "away_logo": "",
-              "image": {
-                "url": "https://i.ytimg.com/vi/t7oIiQ1ARS8/hqdefault.jpg",
-                "height": 480,
-                "width": 640,
-                "display": "cover",
-                "shape": "square"
-              },
-              "type": "single",
-              "display": "thumbnail-only",
-              "labels": [],
-              "sources": [
-                {
                   "id": "truyen-hinh-youtube-46-source",
                   "name": "Truyền hình & YouTube",
                   "contents": [
                     {
                       "id": "truyen-hinh-youtube-46-content",
-                      "name": "Thiên Nga cơm nước, đợi chờ nhưng mà Phong lại ngó lơ, chẳng màng | NỖI ĐAU KÝ ỨC",
+                      "name": "NỖI ĐAU KÝ ỨC - Tập 41[1]: Bà Châu ép chồng ra quyết định đình chỉ công tác của Diệp",
                       "streams": [
                         {
                           "id": "truyen-hinh-youtube-46-stream-0",
                           "name": "Xem",
                           "remote_data": {
-                            "url": "https://www.youtube.com/watch?v=t7oIiQ1ARS8"
+                            "url": "https://www.youtube.com/watch?v=kKWllxNYsJA"
                           }
                         }
                       ]
